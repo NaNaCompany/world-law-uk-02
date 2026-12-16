@@ -1,0 +1,52 @@
+[
+  {
+    "actNumber": 10,
+    "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[5]/P1group[1]/Title[1]/Repeal[1]",
+    "attributes": {
+      "ChangeId": "key-ecd9b374f5a2fa21796d5441720f6c80-1702551279251",
+      "CommentaryRef": "key-ecd9b374f5a2fa21796d5441720f6c80",
+      "RetainText": "true",
+      "SubstitutionRef": "key-ecd9b374f5a2fa21796d5441720f6c80-1702551279252"
+    },
+    "sourceMarkerSHA256": "271b0864f295d50acca486fccc24f43f432b013986a127acfc72d784c8fdca0d",
+    "sourceHeadingXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[5]/P1group[1]/Title[1]",
+    "completeHeading": "Identifying registrable beneficial ownersDuty to take steps to obtain information",
+    "headingSubtreeSHA256": "973c4c69b27ea6e64093101d0910bc2c3b29ba40a810e77cde148857db398751",
+    "sourceXMLSHA256": "f4f3c32ee20ad5ab47e20f1c46e8d26bce442a520135df3e9944b8b01fc464e9",
+    "owningPage": "acts/2022/10/index.html",
+    "sourceTextRetainedWithoutInventedDecoration": true
+  },
+  {
+    "actNumber": 10,
+    "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[9]/P1group[5]/Title[1]/Repeal[1]",
+    "attributes": {
+      "ChangeId": "key-a691280b4857e5c02d08f731da79bebc-1702553057613",
+      "CommentaryRef": "key-a691280b4857e5c02d08f731da79bebc",
+      "RetainText": "true",
+      "SubstitutionRef": "key-a691280b4857e5c02d08f731da79bebc-1702553057614"
+    },
+    "sourceMarkerSHA256": "3b59369c73dd80ead5f89fc5d2a8869c0560f6a599a914f8e2f14a6510f4c99b",
+    "sourceHeadingXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[9]/P1group[5]/Title[1]",
+    "completeHeading": "Power to protect other informationPower to make regulations protecting material",
+    "headingSubtreeSHA256": "844551db8d280d41a6294c3cae7ecc905aeafd65e4a509431b719572dc28b782",
+    "sourceXMLSHA256": "f4f3c32ee20ad5ab47e20f1c46e8d26bce442a520135df3e9944b8b01fc464e9",
+    "owningPage": "acts/2022/10/index.html",
+    "sourceTextRetainedWithoutInventedDecoration": true
+  },
+  {
+    "actNumber": 3,
+    "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[5]/P1group[1]/Title[1]/Repeal[1]",
+    "attributes": {
+      "ChangeId": "key-9cc70ae91a8e11698310941d97ba4599-1697550203223",
+      "CommentaryRef": "key-9cc70ae91a8e11698310941d97ba4599",
+      "RetainText": "true"
+    },
+    "sourceMarkerSHA256": "05db8f5e8a94c5fbe4862b721c3d95a7482d2f0b6b1715eb7acc484aab986159",
+    "sourceHeadingXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[5]/P1group[1]/Title[1]",
+    "completeHeading": "Extension of temporary increase in annual investment allowance",
+    "headingSubtreeSHA256": "17244efbe4c5969d2ccecacb46c10d55e491d9e183c5c7192ed9b9fc1842c61c",
+    "sourceXMLSHA256": "ccc9e20f8583ae9f99fa011331604f99ef5a1ceb3230493c03bf9a5dd7949f60",
+    "owningPage": "acts/2022/3/index.html",
+    "sourceTextRetainedWithoutInventedDecoration": true
+  }
+]

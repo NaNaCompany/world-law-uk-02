@@ -1,0 +1,199 @@
+{
+  "reviewedAt": "2026-12-16T21:47:57.802663+00:00",
+  "sourceActs": 48,
+  "sourceActsWithSubstantivePages": 48,
+  "individualScopedRightsEditionAndRepeatedWordingReviewPassed": true,
+  "licence": "Open Government Licence v3.0",
+  "licenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "positiveOfficialGrantEvidence": {
+    "refreshedPolicySHA256": "34f6a1e9f7a1a448ec26f66130ec84facc5cc5e42f99d12185936769c15a9fa3",
+    "priorScopedOfficialPolicy": ".tools\\world-law-uk-20261217-reuse-recon\\reuse-and-access-review.json",
+    "actualUnchangedOfficialPolicyEntities": 7
+  },
+  "publicDomainClaimed": false,
+  "absenceOfDCRightsUsedAsLicenceProof": false,
+  "requiredAttribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: legislation.gov.uk; Statute Law Database. © Crown copyright and database right. Exact source edition links, formatting/omission notices and no official endorsement are required.",
+  "all28ReferenceContextsRead": true,
+  "contextCounts": {
+    "rights-and-reproduction": 18,
+    "international-material-reference": 7,
+    "external-standards-and-reports": 3
+  },
+  "contextDispositions": {
+    "Act46": "Two manufacturer/trademark statutory definitions and one court-permission condition. No logos, product material, private work or court records independently imported.",
+    "Act45": "Identity/date references to the Council of Europe minority and regional-language instruments and UN Convention on the Rights of the Child. No independent treaty publication imported.",
+    "Act36": "Statutory ECHR definition, UNCLOS innocent/transit passage cross-reference, and trafficking Convention competent-authority/identity references. No external treaty publication independently imported.",
+    "Act32": "Statutory constable written-permission condition, not a source republication licence.",
+    "Act31": "Three CDPA1988 section48 references/amendments and NHS body power to exploit IP. No underlying private work, data or ideas imported, and no blanket licence inferred.",
+    "Act30": "Tribunal/county court/High Court permission, enforcement and appeal conditions. No private court file imported.",
+    "Act23": "Tribunal/court permission for appeal, not source-reuse permission.",
+    "Act21": "Technical-education qualification copyright transfer references/amendments. Qualification works themselves are not imported.",
+    "Act20": "Overseas-regulator request and individual-consent conditions. No individual records imported.",
+    "Act7": "Copyright Tribunal member age-restriction amendment to CDPA. No separate private editorial work imported.",
+    "Act3": "IFRS17 insurance-contract and accounting-subsidiary references plus tax power in connection with IFRS17. No IAS/IFRS standards or reports independently imported or claimed OGL-covered."
+  },
+  "editionScope": "All48 captures are date-specific revised editions at their exact official DocumentURI. Latest consolidation, full commencement, current legal force, national completeness and indexing are not certified. Preserve prior editions; changed normative text requires a separate edition.",
+  "retainedDisplayReview": {
+    "repealNodes": 174,
+    "RetainTextAllTrue": true,
+    "optionalSubstitutionRefs": 120,
+    "actualReferencedNodeTag": "Addition",
+    "allReferencedCommentaryGroupsResolved": true,
+    "officialRepealCSSRuleEmpty": true,
+    "inventedStrikethroughAdded": false,
+    "sourceCharacterEnSpaceNodes": 2,
+    "literalNBSPPerCharacter": 2,
+    "explicitSourceListOverrides": 12,
+    "alreadyParenthesizedOverridesNotDoubleWrapped": true,
+    "sourceOpeningQuotesPreserved": true,
+    "sourceMetadataNotLegalForceInference": true
+  },
+  "officialRepresentations": {
+    "literalScopedWordStreamPairsEqual": 47,
+    "sourceRepresentationDifferencesPreciselyReviewed": 1,
+    "all48LiteralStreamsEqualClaimed": false,
+    "Act5Schedule1": {
+      "passedSourceDiscrepancyReview": true,
+      "reviewedAt": "2026-12-16T21:39:28.368639+00:00",
+      "actNumber": 5,
+      "sourceXMLSHA256": "543bf7393fa4eb125c28d0992e0fdda2768b993e08589a6f677e6779e257afa7",
+      "sourceHTMLSHA256": "dd1745516d12e97282ec953e9b7fb706dd8290a9170db3ac587ffc560e121304",
+      "sourceDocumentURI": "http://www.legislation.gov.uk/ukpga/2022/5/2022-06-06",
+      "bound": {
+        "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/P1group[3]/P1[1]/P1para[1]/P2[3]/P2para[1]/P3[4]/P3para[1]/AppendText[1]",
+        "sourceAppendSHA256": "b61e5d8dad11799050755cde0eeb44b75d188143ff17b7df28960c2d3fc4273c",
+        "sourceBlockXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/P1group[3]/P1[1]/P1para[1]/P2[3]/P2para[1]/P3[4]/P3para[1]/BlockAmendment[1]",
+        "sourceBlockSHA256": "6e2fe177c9469eca3e6022f1d325895b7d8ade22b3b447d6ae997d61fa607e0e",
+        "sourceEmptyListItemXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[1]/ScheduleBody[1]/P1group[3]/P1[1]/P1para[1]/P2[3]/P2para[1]/P3[4]/P3para[1]/BlockAmendment[1]/UnorderedList[1]/ListItem[1]/Para[1]/OrderedList[1]/ListItem[2]",
+        "sourceEmptyListItemSHA256": "e6af56f1f96a3b9cc6a5089c87af6b6a79751e60d927f67d2b560f332756b01e",
+        "HTMLULXPath": "/div[1]/div[1]/ul[15]",
+        "HTMLULSHA256": "98ae02cf1f060988cf3a61f84468fb274e868736c11939596be191a0793896cf",
+        "HTMLLastItemXPath": "/div[1]/div[1]/ul[15]/li[1]/div[1]/div[1]/div[2]",
+        "HTMLLastItemSHA256": "1f1350ac858bc3d20df56f5b1fbae0c15c1720386106d3c96a14aa990e5a58a4"
+      },
+      "actualCharacterDifference": {
+        "offset": 50478,
+        "XML": ";",
+        "HTML": "”"
+      },
+      "allOther56383ScopedCharactersEqual": true,
+      "sourceOriginalSemicolonRetainedForProjection": true,
+      "officialRepresentationsNotFalselyReportedAsEqual": true,
+      "noComparatorOrOfficialSourceBytesChanged": true,
+      "candidateNoticeRequiredOnAct5Schedule1": true,
+      "notice": "The captured official XML retains a semicolon after the quoted empty list item in Schedule1 paragraph3(3)(d); the official XHTML shows an unwrapped closing quotation mark in its place. This reproduction preserves the XML punctuation. Consult the official source for legal effect.",
+      "actualIndependentMutationsRejected": 8,
+      "negativeCases": [
+        {
+          "case": "source-semicolon-changed",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "56ad60ba12176d730020e398911226c053a497451fae73556e7fb1a8986ddc68",
+          "mutatedHTMLTreeSHA256": "1be7323c88255bd424224e4287a1312874e9c4c2f3d08412f4950a5e12abf9d8",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "source-empty-item-word-added",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "e3af46ac50727ce3f9eb0a59dcb2290f05ae90450e7e1ec120e8d26069bf733a",
+          "mutatedHTMLTreeSHA256": "1be7323c88255bd424224e4287a1312874e9c4c2f3d08412f4950a5e12abf9d8",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "source-amendment-format-changed",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "3102217eb9cb51a7562ff3f25a5bd4cc46cb2eeecc826198083acb4631454e51",
+          "mutatedHTMLTreeSHA256": "1be7323c88255bd424224e4287a1312874e9c4c2f3d08412f4950a5e12abf9d8",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "HTML-closing-quote-changed",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "569ca9fc1c3b0af4976a22f1d1db04511cb4f07e580ed67f68a0f43995b6f6b7",
+          "mutatedHTMLTreeSHA256": "4bf72ae64e8dbddcec90bc0197fe46c9a309b1d4df1008615d1327f7a1c4b6df",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "HTML-empty-item-word-added",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "569ca9fc1c3b0af4976a22f1d1db04511cb4f07e580ed67f68a0f43995b6f6b7",
+          "mutatedHTMLTreeSHA256": "aabbce5fb4eea908939f1366ef49407af166a65f116d6617ec9c2c38361de56d",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "HTML-definition-identity-changed",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "569ca9fc1c3b0af4976a22f1d1db04511cb4f07e580ed67f68a0f43995b6f6b7",
+          "mutatedHTMLTreeSHA256": "844f3544bae3cd16ee85ebf749898939e41c337a0ea9019b88e680ad6d877159",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "scoped-XML-extra-word-change",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "569ca9fc1c3b0af4976a22f1d1db04511cb4f07e580ed67f68a0f43995b6f6b7",
+          "mutatedHTMLTreeSHA256": "1be7323c88255bd424224e4287a1312874e9c4c2f3d08412f4950a5e12abf9d8",
+          "mutatedXMLScopedStreamSHA256": "1ccc20e28b4cbb7cb02f11d9c11567462eb843f447356e531c842e59089d0266",
+          "mutatedHTMLScopedStreamSHA256": "61612254bc5864aa7ba3f30b5419cc8ace385e4725f6bf40e1cf86e8d4b08981"
+        },
+        {
+          "case": "scoped-HTML-extra-word-change",
+          "actualIndependentMutationRejected": true,
+          "mutatedXMLTreeSHA256": "569ca9fc1c3b0af4976a22f1d1db04511cb4f07e580ed67f68a0f43995b6f6b7",
+          "mutatedHTMLTreeSHA256": "1be7323c88255bd424224e4287a1312874e9c4c2f3d08412f4950a5e12abf9d8",
+          "mutatedXMLScopedStreamSHA256": "1981e1c10da8ce48b03765b644cd6063d5ba63cde80e3fb081197d1641ae3100",
+          "mutatedHTMLScopedStreamSHA256": "4dc544d9acc935003c2a1fb3d64b97d276666f52bce6e10c95ba02cae7c9c2d6"
+        }
+      ],
+      "fullBodyRightsEditionDedupAndPublicAdmissionStillRequired": true
+    }
+  },
+  "repeatedWordingReview": {
+    "groups": 10,
+    "actual14NewContextTextsAndStructuralContextsRead": true,
+    "dispositions": [
+      "Acts44s29 and20s12 bind the Crown in separate enactment contexts.",
+      "Act38s10 applies regulation powers to that Act, unlike the older Social Security Additional Payments Act.",
+      "Act37s38 Schedule10 concerns elective-office disqualification Part5; Act32s96 Schedule10 concerns road traffic Part5.",
+      "Act35s17 concerns Part2 Chapter1 Criminal procedure; s30 concerns Part2 Chapter2 Online procedure. The repeated this Chapter power has distinct statutory scope.",
+      "Act32s206 gives Sentencing Act2020 section419 effect to amendments by this Act, distinct from Sentencing2026.",
+      "Act30s163 finances its own enactment, distinct from Victims and Prisoners2024 and Online Safety2023.",
+      "Acts20s20 and2s8 specify their own territorial extent despite repeated formula.",
+      "Act3s103 introduces abbreviations for its own Finance Act; the omitted abbreviation table is disclosed, and prior Finance Acts retain their own contexts.",
+      "Act2s9 commences its own enactment on passage, distinct from the older Northern Ireland enactment.",
+      "Act1s24 specifies its own territorial extent, distinct from Pedicabs2024."
+    ],
+    "distinctWithinBatchWordings": 1915,
+    "newHashesRelativeToPublishedPriorYearsSameRenderer": 1907,
+    "globalUniquenessAcrossDifferentRenderersCertified": false
+  },
+  "newSubstantiveSourceContextsForCandidate": 1919,
+  "privateNativeUnits": 1933,
+  "heldNonSubstantiveUnits": 14,
+  "heldSourceIdentifiers": [
+    "http://www.legislation.gov.uk/id/ukpga/2022/48/section/2",
+    "http://www.legislation.gov.uk/id/ukpga/2022/40/section/3",
+    "http://www.legislation.gov.uk/id/ukpga/2022/40/section/4",
+    "http://www.legislation.gov.uk/id/ukpga/2022/39/schedule",
+    "http://www.legislation.gov.uk/id/ukpga/2022/36/section/68",
+    "http://www.legislation.gov.uk/id/ukpga/2022/32/schedule/1",
+    "http://www.legislation.gov.uk/id/ukpga/2022/32/schedule/2",
+    "http://www.legislation.gov.uk/id/ukpga/2022/30/section/125",
+    "http://www.legislation.gov.uk/id/ukpga/2022/21/section/6",
+    "http://www.legislation.gov.uk/id/ukpga/2022/21/section/9",
+    "http://www.legislation.gov.uk/id/ukpga/2022/10/section/29",
+    "http://www.legislation.gov.uk/id/ukpga/2022/10/section/29A",
+    "http://www.legislation.gov.uk/id/ukpga/2022/5/schedule/2",
+    "http://www.legislation.gov.uk/id/ukpga/2022/3/section/102"
+  ],
+  "allPrivateModelBodySourceCorruptionCasesRejected": 11264,
+  "sourceRawRendererUnchanged": true,
+  "sourceCharacterPresentationVersion": "clml-2023-source-character-presentation-v1",
+  "sourceCharacterPresentationSHA256": "d8423d23d5329dc17e40234dc20365dd0552e74daab5def3d91dbbf0e4481cdd",
+  "fullCandidateHTMLDisplayNumericCanonicalPublisherCapacityAndLiveValidationPending": true,
+  "newPublicPages": 0
+}
