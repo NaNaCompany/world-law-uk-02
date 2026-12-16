@@ -79,5 +79,20 @@
     "369f862cbdf9c189651f2f8e2155f2ca7063f13c24c2c62e81bda3f94fbc0389",
     "c175a18117781886a87d171e1512cc9f1a3298b96199bc5af1a49c1c6cb76be5"
   ],
-  "outsideNativeTextSlotsAccounted": 2572
+  "outsideNativeTextSlotsAccounted": 2572,
+  "sourceFamily": "UK-CLML",
+  "country": "GB",
+  "sourceActsWithSubstantiveBodies": 48,
+  "rightsEditionScope": {
+    "publicDomain": false,
+    "positiveLicence": "Open Government Licence v3.0; positive official grant, attribution and individual scoped source review.",
+    "scopedReviewSHA256": "6fa5e8435ad76d91ffaeb9cacb699781308788e73184115a387887686ded116b"
+  },
+  "sourceChangeMarkers": {
+    "allSourceMarkers": 174,
+    "publicBodyMarkers": 171,
+    "outsideNativeTitleMarkers": 3,
+    "outsideNativeMetadata": "outside-native-change-markers.json",
+    "inventedDecorationOrLegalForceInference": false
+  }
 }
