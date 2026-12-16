@@ -1,0 +1,45 @@
+{
+  "exactAdditionalHeadings": [
+    {
+      "actNumber": 39,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Pblock[2]/Title[1]",
+      "exactSourceText": "Interpretation and final provisions",
+      "sourceSubtreeSHA256": "1c07722962885723180e4fa8a77ef5ed0bf851cafbda6e6e2c44b323c1e286ac",
+      "wholeXMLSHA256": "b301f32e5f24fca7ebb1f849a22c6f30252160aeab13cde56341f4badebc2020",
+      "reason": "Title belongs to an official-link-only status/table unit or wholly repealed snapshot; preserve heading in Act overview without generating a substantive body page."
+    },
+    {
+      "actNumber": 30,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[4]/Chapter[3]/P1group[7]/Title[1]",
+      "exactSourceText": "Application of section 262",
+      "sourceSubtreeSHA256": "2613f552b5ab2eb1c2e49efa37fc9848c2e238e4ad541fd2021a1e01c7db995d",
+      "wholeXMLSHA256": "69757aa9d88a6d2ca5afcf4171aaf979364f7a82f2587bd7828167f9bf37727b",
+      "reason": "Title belongs to an official-link-only status/table unit or wholly repealed snapshot; preserve heading in Act overview without generating a substantive body page."
+    },
+    {
+      "actNumber": 9,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Pblock[1]/Title[1]",
+      "exactSourceText": "Implementation of FTAs",
+      "sourceSubtreeSHA256": "6750d252aa9cc1b9872ccd78e02ca373db9df705a15520b737dd0580b84bcd3e",
+      "wholeXMLSHA256": "fd3d275901b2eb1e1e92254f2b8921a95a7da2d1dbe3811f325639b4a9526be8",
+      "reason": "Title belongs to an official-link-only status/table unit or wholly repealed snapshot; preserve heading in Act overview without generating a substantive body page."
+    },
+    {
+      "actNumber": 9,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Pblock[2]/Title[1]",
+      "exactSourceText": "General and final provision",
+      "sourceSubtreeSHA256": "714ce2a8f3d27ddeada326c7460db605ee1e45f91d925dd443ee7a7fb7df6bf7",
+      "wholeXMLSHA256": "fd3d275901b2eb1e1e92254f2b8921a95a7da2d1dbe3811f325639b4a9526be8",
+      "reason": "Title belongs to an official-link-only status/table unit or wholly repealed snapshot; preserve heading in Act overview without generating a substantive body page."
+    },
+    {
+      "actNumber": 9,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Title[1]",
+      "exactSourceText": "Schedules",
+      "sourceSubtreeSHA256": "f00c8715daa31dcf850844ffd9c8ac0be7229a69511f54fb741d46e7bfd06a95",
+      "wholeXMLSHA256": "fd3d275901b2eb1e1e92254f2b8921a95a7da2d1dbe3811f325639b4a9526be8",
+      "reason": "Title belongs to an official-link-only status/table unit or wholly repealed snapshot; preserve heading in Act overview without generating a substantive body page."
+    }
+  ],
+  "noHeldUnitPromotedToBodyPage": true
+}
