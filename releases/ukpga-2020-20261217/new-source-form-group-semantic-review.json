@@ -1,0 +1,301 @@
+{
+  "passed": true,
+  "reviewedAt": "2026-12-17T00:47:29.499138+00:00",
+  "sourceFormInstances": [
+    {
+      "actNumber": 12,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[11]/ScheduleBody[1]/Pblock[4]/P1[1]/P1para[1]/P2[2]/P2para[1]/Form[1]",
+      "attributes": {
+        "Orientation": "portrait"
+      },
+      "sourceSubtreeSHA256": "4255c900f43ddb60421a4734f4c940d1b0a9b9a73de49d83b4a1e2a2116e910f",
+      "onlyChildIsExcludedFigure": true,
+      "retainedTextCharacters": 0,
+      "sourceResourceRef": "r10001",
+      "sourceResourceURISHA256": "fe75e5e83c5a0f16cee459dcc7f0e2a211ff8d4bf6923c3d9a4c4e26da566973",
+      "HTMLFrameXPath": "/div[1]/div[1]/div[358]",
+      "HTMLFrameSHA256": "79ccab9f919e60cb11490fffd777204178f6337e902df4620cc4b6848976c3c3",
+      "HTMLImageURIExactlySourceResource": true,
+      "imageFetched": false,
+      "displayDisposition": "Keep source Form wrapper/Orientation metadata with positional figure omission; no image payload or invented source wording."
+    },
+    {
+      "actNumber": 12,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[11]/ScheduleBody[1]/Pblock[4]/P1[1]/P1para[1]/P2[2]/P2para[1]/Form[2]",
+      "attributes": {
+        "Orientation": "portrait"
+      },
+      "sourceSubtreeSHA256": "f8d87800c045059ee5e3842073ea2bf75244035de2387f9d21b50bd528e41c15",
+      "onlyChildIsExcludedFigure": true,
+      "retainedTextCharacters": 0,
+      "sourceResourceRef": "r10002",
+      "sourceResourceURISHA256": "c3a7b16261d69704833a54808414fb8b28d8f9ca35054726f752ddf27f9e08d8",
+      "HTMLFrameXPath": "/div[1]/div[1]/div[360]",
+      "HTMLFrameSHA256": "d396640cbf7c7d151240679d3d83d5930341356a01fba6e7b4af81e1cdb9742b",
+      "HTMLImageURIExactlySourceResource": true,
+      "imageFetched": false,
+      "displayDisposition": "Keep source Form wrapper/Orientation metadata with positional figure omission; no image payload or invented source wording."
+    },
+    {
+      "actNumber": 12,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[11]/ScheduleBody[1]/Pblock[4]/P1[1]/P1para[1]/P2[2]/P2para[1]/Form[3]",
+      "attributes": {
+        "Orientation": "portrait"
+      },
+      "sourceSubtreeSHA256": "9327e827fcdd719e68432d1f5c78df8833a2780f1f455b21fc7ec4bffec6fae7",
+      "onlyChildIsExcludedFigure": true,
+      "retainedTextCharacters": 0,
+      "sourceResourceRef": "r10003",
+      "sourceResourceURISHA256": "3a99c646e729741ab147b05096e400990fd98dd696102fb8233d69806cc0d7e8",
+      "HTMLFrameXPath": "/div[1]/div[1]/div[362]",
+      "HTMLFrameSHA256": "842ba47556d583c3cb432e2be5abd6e78d8f6617383a28e60f9f8a4a1b7b71fb",
+      "HTMLImageURIExactlySourceResource": true,
+      "imageFetched": false,
+      "displayDisposition": "Keep source Form wrapper/Orientation metadata with positional figure omission; no image payload or invented source wording."
+    }
+  ],
+  "sourceGroupInstances": [
+    {
+      "actNumber": 17,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Group[1]",
+      "sourceSubtreeSHA256": "00fb1d9ad9912e137bd42afee895f39f04e3d2795ee558d24c19f23cf58c13e7",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/group/FIRST/2026-11-26",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/group/FIRST",
+        "NumberOfProvisions": "2",
+        "id": "group-FIRST",
+        "RestrictStartDate": "2020-12-01"
+      },
+      "number": "FIRST GROUP OF PARTS",
+      "title": "Introductory provisions and overview",
+      "HTMLAnchorXPath": "/div[1]/div[1]/a[1]",
+      "HTMLHeadingXPath": "/div[1]/div[1]/h2[1]",
+      "HTMLHeadingSHA256": "d788abd71507954124bfe2faad07b81e223c7351ee984afe1b592f38fdc7044d",
+      "HTMLNumberXPath": "/div[1]/div[1]/h2[1]/span[1]",
+      "HTMLTitleXPath": "/div[1]/div[1]/h2[1]/span[2]",
+      "sourceNumberAndTitleExactlyMatchDisplayedTextExcludingExplicitExtentAnnotation": true,
+      "displayDisposition": "Grouping ancestor, not standalone body. Preserve source headings and all ancestor metadata in contents and descendant contexts; do not infer legal force."
+    },
+    {
+      "actNumber": 17,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Group[2]",
+      "sourceSubtreeSHA256": "aef84e5b83508a545bd5f5595e9313a18e90f5cad7dd63bbec70d7773014965e",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/group/SECOND/2026-11-26",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/group/SECOND",
+        "NumberOfProvisions": "82",
+        "id": "group-SECOND",
+        "RestrictExtent": "E+W+S+N.I.",
+        "RestrictStartDate": "2026-10-05"
+      },
+      "number": "SECOND GROUP OF PARTS",
+      "title": "Provisions applying to sentencing courts generally",
+      "HTMLAnchorXPath": "/div[1]/div[1]/a[5]",
+      "HTMLHeadingXPath": "/div[1]/div[1]/h2[2]",
+      "HTMLHeadingSHA256": "067dd15f23714c6c25cef425026dddd46c81cf1bb7a51cf51f1850042b7b4f1f",
+      "HTMLNumberXPath": "/div[1]/div[1]/h2[2]/span[1]",
+      "HTMLTitleXPath": "/div[1]/div[1]/h2[2]/span[2]",
+      "sourceNumberAndTitleExactlyMatchDisplayedTextExcludingExplicitExtentAnnotation": true,
+      "displayDisposition": "Grouping ancestor, not standalone body. Preserve source headings and all ancestor metadata in contents and descendant contexts; do not infer legal force."
+    },
+    {
+      "actNumber": 17,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Group[3]",
+      "sourceSubtreeSHA256": "59185e24d4c24bea8148052fbbe6b983b7430f9859660c7a88bbf85b4adf60b4",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/group/THIRD/2026-11-26",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/group/THIRD",
+        "NumberOfProvisions": "277",
+        "id": "group-THIRD",
+        "RestrictExtent": "E+W+S+N.I.",
+        "RestrictStartDate": "2026-11-26"
+      },
+      "number": "THIRD GROUP OF PARTS",
+      "title": "Disposals",
+      "HTMLAnchorXPath": "/div[1]/div[1]/a[118]",
+      "HTMLHeadingXPath": "/div[1]/div[1]/h2[3]",
+      "HTMLHeadingSHA256": "66b6d8f9a45195abf655ea502ed2752426e32d795898839a29a9ba1183fc654f",
+      "HTMLNumberXPath": "/div[1]/div[1]/h2[3]/span[1]",
+      "HTMLTitleXPath": "/div[1]/div[1]/h2[3]/span[2]",
+      "sourceNumberAndTitleExactlyMatchDisplayedTextExcludingExplicitExtentAnnotation": true,
+      "displayDisposition": "Grouping ancestor, not standalone body. Preserve source headings and all ancestor metadata in contents and descendant contexts; do not infer legal force."
+    },
+    {
+      "actNumber": 17,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Group[4]",
+      "sourceSubtreeSHA256": "3239ed8a5deab8592698451d0bbdba8bde43b4c681eaa369ebf3ac4b30de729f",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/group/FOURTH/2026-11-26",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/group/FOURTH",
+        "NumberOfProvisions": "83",
+        "id": "group-FOURTH",
+        "RestrictStartDate": "2026-11-26"
+      },
+      "number": "FOURTH GROUP OF PARTS",
+      "title": "Further powers relating to sentencing",
+      "HTMLAnchorXPath": "/div[1]/div[1]/a[495]",
+      "HTMLHeadingXPath": "/div[1]/div[1]/h2[4]",
+      "HTMLHeadingSHA256": "a61f911fdaeeee4b308d2993906e1191b05b8cfcd6f7bcf17dd02dac9ab8f37a",
+      "HTMLNumberXPath": "/div[1]/div[1]/h2[4]/span[1]",
+      "HTMLTitleXPath": "/div[1]/div[1]/h2[4]/span[2]",
+      "sourceNumberAndTitleExactlyMatchDisplayedTextExcludingExplicitExtentAnnotation": true,
+      "displayDisposition": "Grouping ancestor, not standalone body. Preserve source headings and all ancestor metadata in contents and descendant contexts; do not infer legal force."
+    },
+    {
+      "actNumber": 17,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Group[5]",
+      "sourceSubtreeSHA256": "28d5c6094fd04faea30698db80b9c207e195663d466b97e91328a4995e90fa66",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/group/FIFTH/2026-11-26",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/group/FIFTH",
+        "NumberOfProvisions": "28",
+        "id": "group-FIFTH",
+        "RestrictStartDate": "2026-10-01"
+      },
+      "number": "FIFTH GROUP OF PARTS",
+      "title": "Sentencing: miscellaneous provision and interpretation",
+      "HTMLAnchorXPath": "/div[1]/div[1]/a[580]",
+      "HTMLHeadingXPath": "/div[1]/div[1]/h2[5]",
+      "HTMLHeadingSHA256": "9d111564459a0a3ed0b6b6885c774a4cf058aea42a0705ccbe40b563f086f65b",
+      "HTMLNumberXPath": "/div[1]/div[1]/h2[5]/span[1]",
+      "HTMLTitleXPath": "/div[1]/div[1]/h2[5]/span[2]",
+      "sourceNumberAndTitleExactlyMatchDisplayedTextExcludingExplicitExtentAnnotation": true,
+      "displayDisposition": "Grouping ancestor, not standalone body. Preserve source headings and all ancestor metadata in contents and descendant contexts; do not infer legal force."
+    },
+    {
+      "actNumber": 17,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Group[6]",
+      "sourceSubtreeSHA256": "9b796e00359d9e7f3dc3e3e1f4d75b18a52086ca9327b898a5b317e4de6c77d3",
+      "attributes": {
+        "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/17/group/SIXTH/2026-11-26",
+        "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/17/group/SIXTH",
+        "NumberOfProvisions": "14",
+        "id": "group-SIXTH",
+        "RestrictStartDate": "2026-10-01"
+      },
+      "number": "SIXTH GROUP OF PARTS",
+      "title": "Supplementary",
+      "HTMLAnchorXPath": "/div[1]/div[1]/a[618]",
+      "HTMLHeadingXPath": "/div[1]/div[1]/h2[6]",
+      "HTMLHeadingSHA256": "4a47b0c43e5f39984aefa783bac0740435c0997aa5a164457ed95e161b26b971",
+      "HTMLNumberXPath": "/div[1]/div[1]/h2[6]/span[1]",
+      "HTMLTitleXPath": "/div[1]/div[1]/h2[6]/span[2]",
+      "sourceNumberAndTitleExactlyMatchDisplayedTextExcludingExplicitExtentAnnotation": true,
+      "displayDisposition": "Grouping ancestor, not standalone body. Preserve source headings and all ancestor metadata in contents and descendant contexts; do not infer legal force."
+    }
+  ],
+  "actualSourceOrHTMLMutationsRejected": [
+    {
+      "case": "Form1-source-text-added",
+      "rejected": true
+    },
+    {
+      "case": "Form1-resource-reference-changed",
+      "rejected": true
+    },
+    {
+      "case": "Form1-HTML-image-URI-changed",
+      "rejected": true
+    },
+    {
+      "case": "Form2-source-text-added",
+      "rejected": true
+    },
+    {
+      "case": "Form2-resource-reference-changed",
+      "rejected": true
+    },
+    {
+      "case": "Form2-HTML-image-URI-changed",
+      "rejected": true
+    },
+    {
+      "case": "Form3-source-text-added",
+      "rejected": true
+    },
+    {
+      "case": "Form3-resource-reference-changed",
+      "rejected": true
+    },
+    {
+      "case": "Form3-HTML-image-URI-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group1-source-number-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group1-source-ancestor-date-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group1-HTML-title-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group2-source-number-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group2-source-ancestor-date-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group2-HTML-title-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group3-source-number-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group3-source-ancestor-date-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group3-HTML-title-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group4-source-number-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group4-source-ancestor-date-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group4-HTML-title-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group5-source-number-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group5-source-ancestor-date-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group5-HTML-title-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group6-source-number-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group6-source-ancestor-date-changed",
+      "rejected": true
+    },
+    {
+      "case": "Group6-HTML-title-changed",
+      "rejected": true
+    }
+  ],
+  "all27ActualNegativeCasesRejected": true,
+  "officialImagesOrOtherResourcesFetched": false,
+  "sourceXMLHTMLOrPublishedPagesChanged": false,
+  "sourceRendererOrBodyRightsAdmissionApproved": false
+}

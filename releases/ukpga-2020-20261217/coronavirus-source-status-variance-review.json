@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "exactNativeSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2020/7/schedule/25",
+  "sourceParagraphIdentifier": "http://www.legislation.gov.uk/id/ukpga/2020/7/schedule/25/paragraph/2",
+  "sourceParagraphAttributes": {
+    "DocumentURI": "http://www.legislation.gov.uk/ukpga/2020/7/schedule/25/paragraph/2/2026-09-17",
+    "IdURI": "http://www.legislation.gov.uk/id/ukpga/2020/7/schedule/25/paragraph/2",
+    "RestrictStartDate": "2022-06-28",
+    "id": "schedule-25-paragraph-2",
+    "Status": "Repealed",
+    "Match": "false"
+  },
+  "actual32DotPlaceholderAbsentInPublisherHTML": true,
+  "allOtherScopedCharactersEqual": true,
+  "rawSourceTextPreserved": true,
+  "notice": "The XML source retains a repealed paragraph 2 status placeholder in Schedule 25 that is absent from the captured official HTML representation. This page follows the XML source; no missing substantive words were inferred.",
+  "noticeMustBindExactSourceIdentifierNotParagraphNumber": true,
+  "sourceOrPreviouslyPublishedFilesChanged": false
+}

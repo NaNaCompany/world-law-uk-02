@@ -1,0 +1,371 @@
+{
+  "comparatorSHA256": "7d5db66e8d11463f3c494f5472f004c00c9bb7eb115228a580b14ff3822c7b71",
+  "actualPositiveCases": 4,
+  "actualNegativeCasesRejected": 32,
+  "allCasesPassed": true,
+  "cases": [
+    {
+      "actNumber": 7,
+      "case": "unmodified actual source pair 7",
+      "positiveUnchanged": true,
+      "actualRejected": false,
+      "assertion": null,
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "9c43454bb1df6d9786e280432773316c1d9c3fc9a411d109b305e226c1dec549",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 14,
+      "case": "unmodified actual source pair 14",
+      "positiveUnchanged": true,
+      "actualRejected": false,
+      "assertion": null,
+      "mutatedXMLSHA256": "a0db9329821b859edb48aafec752f9ae393d281c209969c78bb62e577d3fc2d3",
+      "mutatedHTMLSHA256": "3bda492afd886b4bb7cc3b2e41bbc40f4b829f36ce6c74ea41af797d18600202",
+      "comparisonEqual": true
+    },
+    {
+      "actNumber": 15,
+      "case": "unmodified actual source pair 15",
+      "positiveUnchanged": true,
+      "actualRejected": false,
+      "assertion": null,
+      "mutatedXMLSHA256": "dcc5bb18722be860e54da6de6b06018f9ebc3843fe619cc3187742fcb54804ba",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": true
+    },
+    {
+      "actNumber": 21,
+      "case": "unmodified actual source pair 21",
+      "positiveUnchanged": true,
+      "actualRejected": false,
+      "assertion": null,
+      "mutatedXMLSHA256": "49e0009e05fc21885b6380ff36dd62ba04c5c464ad21a4212106d05661e0f4a5",
+      "mutatedHTMLSHA256": "c0a937d264722355cea13fd0eeb6bf01ad5629c4b8f24405436a87f65b6c4072",
+      "comparisonEqual": true
+    },
+    {
+      "actNumber": 7,
+      "case": "source reference 7 Section999",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Collapsed schedule reference differs in actual non-whitespace source characters",
+      "mutatedXMLSHA256": "bf6cee9645a93a091703ea331a2631a5cafa60bdcd396bcb7dc03c2680998894",
+      "mutatedHTMLSHA256": "9c43454bb1df6d9786e280432773316c1d9c3fc9a411d109b305e226c1dec549",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "source reference 7 ChangedReference",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Collapsed schedule reference differs in actual non-whitespace source characters",
+      "mutatedXMLSHA256": "9a2cd0c3e79b86fdd1743772cceec8fb926928b820dc54ccbbbe98c6a4b77df9",
+      "mutatedHTMLSHA256": "9c43454bb1df6d9786e280432773316c1d9c3fc9a411d109b305e226c1dec549",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 14,
+      "case": "source reference 14 Section999",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Collapsed schedule reference differs in actual non-whitespace source characters",
+      "mutatedXMLSHA256": "cfcd72223713a5d31941b67a61e75e80e1a5b45c8396f16d0bcc7f13d9a709dc",
+      "mutatedHTMLSHA256": "3bda492afd886b4bb7cc3b2e41bbc40f4b829f36ce6c74ea41af797d18600202",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 14,
+      "case": "source reference 14 ChangedReference",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Collapsed schedule reference differs in actual non-whitespace source characters",
+      "mutatedXMLSHA256": "c0631b3c637dbe1a9a28ac4ff3802ec366c048a0668dfb155d073e0d23b42b7e",
+      "mutatedHTMLSHA256": "3bda492afd886b4bb7cc3b2e41bbc40f4b829f36ce6c74ea41af797d18600202",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 21,
+      "case": "source reference 21 Section999",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Collapsed schedule reference differs in actual non-whitespace source characters",
+      "mutatedXMLSHA256": "c96a3f5a677ffc598abe7c894fa5a31e4e37934bd7aa5b6339d01033104e9455",
+      "mutatedHTMLSHA256": "c0a937d264722355cea13fd0eeb6bf01ad5629c4b8f24405436a87f65b6c4072",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 21,
+      "case": "source reference 21 ChangedReference",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Collapsed schedule reference differs in actual non-whitespace source characters",
+      "mutatedXMLSHA256": "00fb262101e4d2743bbc8726495e26dc5c9dc700ae07f3a43a1c29e7c98aad50",
+      "mutatedHTMLSHA256": "c0a937d264722355cea13fd0eeb6bf01ad5629c4b8f24405436a87f65b6c4072",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown status word schedule6",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "4e6f01b7441eea2d726b0aa1fa4474360afaf515cabfd2e48beacbc7be47130f",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown status markup schedule6",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unreviewed status-scope markup",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "486625de3d8859c354031f72c1332beca2e9f95e68c7a4da1ce686062493fcae",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unowned status heading schedule6",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unowned publisher status-scope header",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "3dc0a5e09004dff9507e76953d7497b1f527542d241bfe3a2f118ceea44725be",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown status word schedule9",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unexpected non-status or different-dot text in collapsed source-bound status scope",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "9516eb663f64a25b751130d50bf26fe0d2f95e8e2bf381b6d175bcd941ff20e2",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown status markup schedule9",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unreviewed status-scope markup",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "9586e777623d51057ca28a12468b2f60f5b63bd5adf3b8ef81ded1d5fe5190ec",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unowned status heading schedule9",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unowned publisher status-scope header",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "4997d901f422726a9e1e6339e3b035b3cbb4e5be134fd8135e88d15f7233b023",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown status word schedule26",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "5d6d851f9f9662792b7c7308f1623fee04b9bdb50f0b01fac47c90a0afa0c467",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown status markup schedule26",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unreviewed status-scope markup",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "5dddcf84008ecb41e5bcc1be5cfd75c9b5601b154af740176058fd7bad0fa0b3",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unowned status heading schedule26",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unowned publisher status-scope header",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "4c9143bf966ca6565ca718083779342008485e66af24c0b3aa4ed61d6ca6f0bd",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "actual unowned source-status header text",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unowned publisher status-scope header",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "ed21258109b84ba9a12c3f73398fac99ba760eb1a32f432462f8cf50df648145",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "unknown future wrapper",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Unreviewed next schedule layout boundary",
+      "mutatedXMLSHA256": "86ac3ef4def818aa5d020ffce27ba293d109aab894834fa14d8f8ab25a2dda37",
+      "mutatedHTMLSHA256": "5eab34ac3ae7c92c984806a0edad47ae07628a561fdcf59e267afc77521b2391",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "missing declared count cannot hide actual P1",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": "Missing provision count with actual source P1 nodes requires review",
+      "mutatedXMLSHA256": "c834865e50f2728165b2d7d20a9861957b30d03bc6ddcc3ddec7f9c507810573",
+      "mutatedHTMLSHA256": "9c43454bb1df6d9786e280432773316c1d9c3fc9a411d109b305e226c1dec549",
+      "comparisonEqual": null
+    },
+    {
+      "actNumber": 7,
+      "case": "source status cannot hide substantive text",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "9216506c2550998dc6412b2877551bd85e1a99d559d38ee3f853d6868ca4af53",
+      "mutatedHTMLSHA256": "9c43454bb1df6d9786e280432773316c1d9c3fc9a411d109b305e226c1dec549",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 7,
+      "case": "retained source body word corruption",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "a6c81ea42cfedc84418ab73899e6c74ee6470311b9c8697f4e3a8bbc040020bf",
+      "mutatedHTMLSHA256": "9c43454bb1df6d9786e280432773316c1d9c3fc9a411d109b305e226c1dec549",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual nested source full stop changed 0",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "18b1a614bb8d956e7dd3cbaa985e8004eb145c90a4a9eedd14ac927331b01536",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual nested source amendment identity changed 0",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "97e06c47784dde52c02d2c26de4c42c09b0774f9d0c989e2b4b0e7843f5caae8",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual publisher post-table full stop changed 0",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "dcc5bb18722be860e54da6de6b06018f9ebc3843fe619cc3187742fcb54804ba",
+      "mutatedHTMLSHA256": "db44fc3cc6c6b3691f881e60b73da0ee53038dabcbf925009b15681c3bc7d089",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual omitted table identity corruption 0",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "457064d4496c49aec7d819791f22148dc4b90a4240b483e2ddb0cf6ad0f293aa",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual nested source full stop changed 1",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "fce9ed0c241ab640fd8774f69865051ac7aa076b613a9873f331464b97cf9d5f",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual nested source amendment identity changed 1",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "9e410478816e8fc8a5d2621f16a946b3ade57d529323ae963de73051d18dc7b6",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual publisher post-table full stop changed 1",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "dcc5bb18722be860e54da6de6b06018f9ebc3843fe619cc3187742fcb54804ba",
+      "mutatedHTMLSHA256": "a58af85c9078536dc7b0f81493f64bb088852ff1b14e2ccd5ce400b495ba1ef2",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual omitted table identity corruption 1",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "fa944f4702335c7054313edec251c61918d1fa7626ff4a49b8959ba80983ac1f",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual nested source full stop changed 2",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "141cf9873eee05fc2fab066b2d5a64e12d15700a3813e536fae1a223d0933c9c",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual nested source amendment identity changed 2",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "a25e7941da4e70b61903615ce010c9e4a84d09a704acab362e4d1bee437c92df",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual publisher post-table full stop changed 2",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "dcc5bb18722be860e54da6de6b06018f9ebc3843fe619cc3187742fcb54804ba",
+      "mutatedHTMLSHA256": "110f6cc329a5421d3fe6d6c35966d922c6d1d912d57628ee0451b86b477562ce",
+      "comparisonEqual": false
+    },
+    {
+      "actNumber": 15,
+      "case": "actual omitted table identity corruption 2",
+      "positiveUnchanged": false,
+      "actualRejected": true,
+      "assertion": null,
+      "mutatedXMLSHA256": "e63a91fb4b0c0fcc8ae1d768143443acb7a95bf5e0a8f63ec12268697f0cfc6a",
+      "mutatedHTMLSHA256": "c18550d0afc7e0ec969bf75c2b2e19efd83c31496d936354d95212dfeac08cb9",
+      "comparisonEqual": false
+    }
+  ],
+  "onlyIndependentlyTracedAct7Exact32DotDifferenceAllowed": true,
+  "allMutationsInMemoryOnly": true,
+  "sourceOrPublishedBytesChanged": false
+}

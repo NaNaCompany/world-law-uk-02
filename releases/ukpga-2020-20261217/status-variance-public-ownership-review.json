@@ -1,0 +1,13 @@
+{
+  "passed": true,
+  "exactNativeSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2020/7/schedule/25",
+  "privateNativeClassification": "empty-or-media-only",
+  "candidatePage": "acts/2020/7/index.html",
+  "heldSourceLabel": "SCHEDULE 25 Public participation in proceedings conducted by video or audio",
+  "notice": "The captured XML retains a repealed paragraph 2 status placeholder in Schedule 25 that is absent from the captured official HTML representation. This status-only schedule has no standalone substantive text page. Its source heading and official edition link are preserved.",
+  "noticeMarker": "2020-7-schedule25",
+  "originalSourceVarianceProofSHA256": "6132f5be84bab7f96c2d903792f4932c2491f80cb1b72e738c2caca14c4ab2ac",
+  "noStandaloneSubstantiveBodyInvented": true,
+  "privateRawXMLPlaceholderPreserved": true,
+  "sourceOrBodyWordsChanged": false
+}

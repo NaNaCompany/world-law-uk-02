@@ -1,0 +1,141 @@
+{
+  "passed": true,
+  "sourceYear": 2020,
+  "sourceBodyPages": 1270,
+  "sourceActs": 29,
+  "heldNonSubstantiveUnits": 86,
+  "heldExternalRightsUnits": 3,
+  "sourceFamily": "UK-CLML",
+  "country": "GB",
+  "rightsEditionScope": {
+    "publicDomain": false,
+    "positiveLicence": "Open Government Licence v3.0; Crown copyright and database right with attribution, edition and modification notices.",
+    "scopedReviewSHA256": "5902d52af442c7dda4f285680b69383a5b8adbc0bf83b2d931546e3aec9c9254"
+  },
+  "scopedRightsEditionReviewPassed": true,
+  "publicDeploymentClaimed": false,
+  "fullCandidateValidationPending": false,
+  "actualNativeCandidateValidationSHA256": "1a90df464fec5691878f40fbfcc857a24167aaac772d2a4bbd849c06dd82c6ac",
+  "actualNativeCandidateExitSHA256": "8ee38d37862e549cfb0d50ff2fc318ecb5341eca6e1753c1b1f40e7da972888f",
+  "completeCandidateHTMLPages": 7118,
+  "allSourceBodyPages": 6923,
+  "sourceSpecificPinnedRenderersPreserved": true,
+  "oldOriginalBodyAndArchivedMetadataPreserved": true,
+  "sourceWordsAndDigitsAndWhitespaceNotNormalized": true,
+  "privateProjectionCorruptionsRejected": 7090,
+  "actualPublicCandidateCorruptionsRejected": {
+    "actual-public-source-character-changed": 1270,
+    "source-scope-attribute-invented": 1270,
+    "actual-explicit-source-punctuation-deleted": 4855,
+    "actual-source-list-label-deleted": 945,
+    "actual-held-heading-source-character-changed": 2
+  },
+  "officialNormativeComparisonSHA256": "52a54c180db6d2b456269021d8b23abea4f7a0d88089abab89bca4d580feedc5",
+  "officialComparisonPassedActNumbers": [
+    29,
+    28,
+    27,
+    26,
+    25,
+    24,
+    23,
+    22,
+    21,
+    20,
+    19,
+    18,
+    17,
+    16,
+    15,
+    14,
+    13,
+    12,
+    11,
+    10,
+    9,
+    8,
+    6,
+    5,
+    4,
+    3,
+    2,
+    1
+  ],
+  "officialPreciselyBoundStatusMarkerVarianceActNumbers": [
+    7
+  ],
+  "sourceNumberPunctuationAttributes": 4855,
+  "outsideNativeTextSlotsAccounted": 1769,
+  "sourceDisplayToolPins": {
+    "display2020SHA256": "156660663fbca5961303c890737b48f8d94287375c387d2ecf2ce3ac74dedc71",
+    "sourceHeading2020SHA256": "bef278f47fbca69b00ca66e43e0f7f0b673a69eda6e43e411ffbc95527b01638",
+    "sourceCharacter2020SHA256": "d64ae0006ff99b71fdbf8a8260280e398b739b747269402c0af2385cdfd9e7f3",
+    "prior2021DisplaySHA256": "8844eafae483b38f38b9f010784ec75835a4fe9ff0fb5b609e8f9a287b4436c2",
+    "actualSourcePresentationReviewSHA256": "6565f3d671b51519123f375895e038cc7d88b814da99499f7cc1f2963140c227",
+    "sourceDependantNestedRepealAndExtentPreservedWithoutLegalInference": true,
+    "priorDisplaySourceNotChanged": true,
+    "previousDisplayPinReceiptSHA256": "28c8241920e6ad0af52cfc9a9131c728f5d4a5459a72a4f6d4c1bb5bf790fc8e",
+    "absentFormatReviewSHA256": "244270f47fe3d646ea95a2744ec3dac791aef36207d789f494c94ef661d9b151"
+  },
+  "externalRightsHoldsNotPublished": 3,
+  "noCountryCompletenessOrCurrentForceCertification": true,
+  "sourceCharacterPublicOwnership": {
+    "passed": true,
+    "actualSourceCharacterNodes": 2,
+    "eligibleBodyOwnedSourceCharacters": 0,
+    "heldHeadingOwnedSourceCharacters": 2,
+    "bodyPunctuationAttributes": 4855,
+    "bodyListOverrides": 945,
+    "outsideHeadingCharacterBindings": [
+      {
+        "actNumber": 27,
+        "sourceCharacterXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+        "sourceCharacterAttributes": {
+          "Name": "NonBreakingSpace"
+        },
+        "sourceCharacterSHA256": "34e62d50e06182e5065ce1d5e0311e8b1e0b78921d899ffe43273210bcfc6482",
+        "owningHeldNativeUnit": "http://www.legislation.gov.uk/id/ukpga/2020/27/schedule/2",
+        "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[1]/Number[1]",
+        "sourceHeadingSubtreeSHA256": "d2aea4080a5e233f51c8df51f9d974f035ad430d96edf7c38caac13806559bb3",
+        "rawHeadingText": "PART1",
+        "presentedHeadingText": "PART 1",
+        "candidatePage": "acts/2020/27/index.html",
+        "exactActualHTMLMarkup": "<p data-source-heading=\"/Legislation[1]/Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[1]/Number[1]\">PART 1</p>",
+        "actualNBSPMutationRejected": true,
+        "noStandaloneSubstantiveBodyInvented": true
+      },
+      {
+        "actNumber": 27,
+        "sourceCharacterXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+        "sourceCharacterAttributes": {
+          "Name": "NonBreakingSpace"
+        },
+        "sourceCharacterSHA256": "34e62d50e06182e5065ce1d5e0311e8b1e0b78921d899ffe43273210bcfc6482",
+        "owningHeldNativeUnit": "http://www.legislation.gov.uk/id/ukpga/2020/27/schedule/2",
+        "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[2]/Number[1]",
+        "sourceHeadingSubtreeSHA256": "b026796dee16ee8898e6e9187180782300d1634219376272d40a18a3e3b17b07",
+        "rawHeadingText": "PART2",
+        "presentedHeadingText": "PART 2",
+        "candidatePage": "acts/2020/27/index.html",
+        "exactActualHTMLMarkup": "<p data-source-heading=\"/Legislation[1]/Primary[1]/Schedules[1]/Schedule[2]/ScheduleBody[1]/Part[2]/Number[1]\">PART 2</p>",
+        "actualNBSPMutationRejected": true,
+        "noStandaloneSubstantiveBodyInvented": true
+      }
+    ],
+    "sourceOrCandidateHTMLBytesChanged": false,
+    "correction": "Both source NonBreakingSpace nodes belong to Act27 Schedule2 Part1/2 headings within an empty/status-only whole schedule. They were already preserved in public Act contents headings, not admitted as standalone substantive text."
+  },
+  "statusOnlyVariancePublicOwnership": {
+    "passed": true,
+    "exactNativeSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2020/7/schedule/25",
+    "privateNativeClassification": "empty-or-media-only",
+    "candidatePage": "acts/2020/7/index.html",
+    "heldSourceLabel": "SCHEDULE 25 Public participation in proceedings conducted by video or audio",
+    "notice": "The captured XML retains a repealed paragraph 2 status placeholder in Schedule 25 that is absent from the captured official HTML representation. This status-only schedule has no standalone substantive text page. Its source heading and official edition link are preserved.",
+    "noticeMarker": "2020-7-schedule25",
+    "originalSourceVarianceProofSHA256": "6132f5be84bab7f96c2d903792f4932c2491f80cb1b72e738c2caca14c4ab2ac",
+    "noStandaloneSubstantiveBodyInvented": true,
+    "privateRawXMLPlaceholderPreserved": true,
+    "sourceOrBodyWordsChanged": false
+  }
+}
