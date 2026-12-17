@@ -1,0 +1,153 @@
+{
+  "passed": true,
+  "reviewedAt": "2026-12-16T23:17:01.092823+00:00",
+  "actNumber": 35,
+  "sourceXMLSHA256": "adcb20d044197b0eab2ca2506957b266d3a8e97702e30e396dc60451085fd92b",
+  "sourceHTMLSHA256": "13a8594b3fd166de068567dccb1293d78aff6e46ebe0a350edbdfc225942600a",
+  "auditedScopedDifferenceCases": [
+    {
+      "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]/AppendText[1]",
+      "sourceAppendSHA256": "0697140bbe362a209f667a8551d2cecebb48d3effee6acd06ad2d80adca588ed",
+      "sourceAppendValue": ".",
+      "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]",
+      "sourceParentSHA256": "9df7d63b595b2b58c8c00d5a433f08282c1b6a2b7883e6548f4f73fc24e7a7d7",
+      "sourceBlockAmendmentAttributes": {
+        "TargetClass": "primary",
+        "TargetSubClass": "unknown",
+        "Context": "schedule",
+        "Format": "double"
+      },
+      "HTMLFrameXPath": "/div[1]/div[1]/p[943]/span[2]",
+      "HTMLFrameSHA256": "cc408ece0383994f73fff80673623d4596c5facd5f8ea41e1093737423dcd55b",
+      "exactHTMLScopedEndOffset": 80944,
+      "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+      "sourceXMLOffset": 80944,
+      "sourcePunctuationMustRemainInBody": true,
+      "varianceKind": "publisher-run-on-punctuation-omission",
+      "HTMLTableXPath": null,
+      "HTMLTableSHA256": null
+    },
+    {
+      "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+      "sourceAppendSHA256": "b61e5d8dad11799050755cde0eeb44b75d188143ff17b7df28960c2d3fc4273c",
+      "sourceAppendValue": ";",
+      "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]",
+      "sourceParentSHA256": "6e75c692cda05e87735c27fb7e4ab70852e50f2ab48d1fbe30f02e5a3f221fcc",
+      "sourceBlockAmendmentAttributes": {
+        "TargetClass": "primary",
+        "TargetSubClass": "unknown",
+        "Context": "schedule",
+        "Format": "double"
+      },
+      "HTMLFrameXPath": "/div[1]/div[1]/p[1009]/span[2]",
+      "HTMLFrameSHA256": "a75b54c95611d8a4fa05d9e4d287544b13ab7131a30b0719b1c4ba32eafd318c",
+      "exactHTMLScopedEndOffset": 86740,
+      "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+      "sourceXMLOffset": 86741,
+      "sourcePunctuationMustRemainInBody": true,
+      "varianceKind": "publisher-run-on-punctuation-omission",
+      "HTMLTableXPath": null,
+      "HTMLTableSHA256": null
+    },
+    {
+      "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+      "sourceAppendSHA256": "0697140bbe362a209f667a8551d2cecebb48d3effee6acd06ad2d80adca588ed",
+      "sourceAppendValue": ".",
+      "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]",
+      "sourceParentSHA256": "5f23b091ddb80d6f6dec6afd911b5e0c20c00f05fece58d5004bd9888bfaf71f",
+      "sourceBlockAmendmentAttributes": {
+        "TargetClass": "primary",
+        "TargetSubClass": "unknown",
+        "Context": "schedule",
+        "Format": "default"
+      },
+      "HTMLFrameXPath": "/div[1]/div[1]/p[1015]/span[2]",
+      "HTMLFrameSHA256": "495d78c4ad4b25f48cc6cbeb323570dfa7088b8bc31d56f86a1b9ace3d007d02",
+      "exactHTMLScopedEndOffset": 87455,
+      "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+      "sourceXMLOffset": 87457,
+      "sourcePunctuationMustRemainInBody": true,
+      "varianceKind": "comparison-only-table-suffix-already-present",
+      "HTMLTableXPath": "/div[1]/div[1]/div[142]",
+      "HTMLTableSHA256": "5f005c344fd4f3ff540105afb778855ca313f5962b425c685671c9573fc4eb42"
+    },
+    {
+      "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+      "sourceAppendSHA256": "b61e5d8dad11799050755cde0eeb44b75d188143ff17b7df28960c2d3fc4273c",
+      "sourceAppendValue": ";",
+      "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]",
+      "sourceParentSHA256": "6e75c692cda05e87735c27fb7e4ab70852e50f2ab48d1fbe30f02e5a3f221fcc",
+      "sourceBlockAmendmentAttributes": {
+        "TargetClass": "primary",
+        "TargetSubClass": "unknown",
+        "Context": "schedule",
+        "Format": "double"
+      },
+      "HTMLFrameXPath": "/div[1]/div[1]/p[1020]/span[2]",
+      "HTMLFrameSHA256": "a75b54c95611d8a4fa05d9e4d287544b13ab7131a30b0719b1c4ba32eafd318c",
+      "exactHTMLScopedEndOffset": 87929,
+      "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+      "sourceXMLOffset": 87932,
+      "sourcePunctuationMustRemainInBody": true,
+      "varianceKind": "publisher-run-on-punctuation-omission",
+      "HTMLTableXPath": null,
+      "HTMLTableSHA256": null
+    }
+  ],
+  "actualPublisherPunctuationVariances": 3,
+  "alreadyPresentXHTMLTableSuffixes": 1,
+  "actualMutationsRejected": [
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]/AppendText[1]",
+      "case": "source-delimiter-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]/AppendText[1]",
+      "case": "actual-HTML-word-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+      "case": "source-delimiter-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+      "case": "actual-HTML-word-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+      "case": "source-delimiter-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+      "case": "actual-HTML-word-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+      "case": "actual-table-cell-word-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+      "case": "source-delimiter-changed",
+      "rejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+      "case": "actual-HTML-word-changed",
+      "rejected": true
+    }
+  ],
+  "allOtherScopedCharactersEqual": true,
+  "officialRepresentationsNotFalselyReportedAsEqual": true,
+  "sourceWordsDigitsOrPunctuationNormalized": false,
+  "candidateSourceIdentifierRequiringNotice": "http://www.legislation.gov.uk/id/ukpga/2021/35/schedule/5",
+  "notice": "Three source AppendText punctuation marks in Schedule 5 are present in the captured XML but absent from the corresponding captured XHTML run-on passages. A separate table-ending punctuation mark is present in both representations and remains retained. This reproduction preserves the XML punctuation. Consult the official source for legal effect.",
+  "finalBodyAndRightsEditionDedupAdmissionStillRequired": true,
+  "newPublicPages": 0
+}

@@ -1,0 +1,707 @@
+{
+  "passed": true,
+  "actualSourceCharacterNodes": 10,
+  "bodyOwnedSourceCharacters": 0,
+  "outsideHeadingOwnedSourceCharacters": 10,
+  "allSourceCharactersHaveExplicitOfficialXHTMLNBSPProof": true,
+  "officialSemanticReviewSHA256": "5e93ccd2ddd85a708e3ddd643b440ddc3dbb9a5e2990696c5279e4df8f02ce84",
+  "sourceWholeXMLUnchanged": true,
+  "rawHeadingTextSlotsUnchanged": true,
+  "separateDerivedDisplayOnlyForSourceDeclaredCharacter": true,
+  "headings": [
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Number[1]",
+      "presentedText": "SCHEDULE 4A",
+      "presentedTextSHA256": "ace7321e8691286ca8be3d2def0bb2c7cac98080ec255af897e910d6f0aa9422",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[1]/Number[1]",
+      "presentedText": "PART 1",
+      "presentedTextSHA256": "ef6b65b158aabe6aa6ff0f68e22a93eee7e5c363d1c6bd5d5686bed61bb97365",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[2]/Number[1]",
+      "presentedText": "PART 2",
+      "presentedTextSHA256": "12f3ac62e7e31ec16e3b46d47f000b1c53b3eb16942be13edc42714fd4b92881",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[3]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[3]/Number[1]",
+      "presentedText": "PART 3",
+      "presentedTextSHA256": "0e5628c9728252e9ecde3d4531eee60fc265811ad50f829f04519adce7cba104",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/Number[1]",
+      "presentedText": "SCHEDULE 4B",
+      "presentedTextSHA256": "3c8df09fcd49d05e8de67be996f1921d512c650a78c7c10e1e2d657a668e3b30",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Number[1]",
+      "presentedText": "PART 1",
+      "presentedTextSHA256": "ef6b65b158aabe6aa6ff0f68e22a93eee7e5c363d1c6bd5d5686bed61bb97365",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[2]/Number[1]",
+      "presentedText": "PART 2",
+      "presentedTextSHA256": "12f3ac62e7e31ec16e3b46d47f000b1c53b3eb16942be13edc42714fd4b92881",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/Number[1]",
+      "presentedText": "SCHEDULE 4C",
+      "presentedTextSHA256": "4712571a183b94be7890bd06b2352b1f9e868f1ecf2bb279ae830e271a2c5368",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Number[1]",
+      "presentedText": "PART 1",
+      "presentedTextSHA256": "ef6b65b158aabe6aa6ff0f68e22a93eee7e5c363d1c6bd5d5686bed61bb97365",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Number[1]",
+      "presentedText": "PART 2",
+      "presentedTextSHA256": "12f3ac62e7e31ec16e3b46d47f000b1c53b3eb16942be13edc42714fd4b92881",
+      "oneActualSourceCharacter": true,
+      "candidatePage": "acts/2021/1/index.html"
+    }
+  ],
+  "heldNativeHeadingsAdded": [
+    {
+      "actNumber": 28,
+      "sourceXPath": "/Legislation[1]/Primary[1]/PrimaryPrelims[1]/Title[1]",
+      "sourceSubtreeSHA256": "994da38f4b265281e3699df0925425ac4f46f05c35979df249f834c287079c99",
+      "text": "Health and Social Care Levy Act 2021 (repealed)",
+      "presentedText": "Health and Social Care Levy Act 2021 (repealed)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/28/introduction",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 28,
+      "sourceXPath": "/Legislation[1]/Primary[1]/PrimaryPrelims[1]/Number[1]",
+      "sourceSubtreeSHA256": "b752c61bc297b4cd6202c164f03bce0bfe37a678905cec02cef92b828d2fd112",
+      "text": "2021 Chapter 28",
+      "presentedText": "2021 Chapter 28",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/28/introduction",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 27,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[1]/Number[1]",
+      "sourceSubtreeSHA256": "720d049b6eff43008e31b86c212824bcfe35946feb51f8073fbb1edff6ccd2dd",
+      "text": "SCHEDULE",
+      "presentedText": "SCHEDULE",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/27/schedule",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 27,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[1]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "eebd94975bd01c0b1fb4c85ea8aa71530d7c25c01fa7f13475f67b4d6a07ec7b",
+      "text": "Appropriations for financial year 2021-22",
+      "presentedText": "Appropriations for financial year 2021-22",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/27/schedule",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 27,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[1]/Reference[1]",
+      "sourceSubtreeSHA256": "c83247dc396eb79d26a79eaed37065cfa563bba870bc7dbc3ed6f05f3447ac80",
+      "text": "\nSection 7",
+      "presentedText": "\nSection 7",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/27/schedule",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 13,
+      "sourceXPath": "/Legislation[1]/Primary[1]/PrimaryPrelims[1]/Title[1]",
+      "sourceSubtreeSHA256": "6c639a27ca14ef86cc9565b6aef799d8de130e091e0042c739b3f1d6836b19f6",
+      "text": "Non-Domestic Rating (Public Lavatories) Act 2021 (repealed)",
+      "presentedText": "Non-Domestic Rating (Public Lavatories) Act 2021 (repealed)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/13/introduction",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 13,
+      "sourceXPath": "/Legislation[1]/Primary[1]/PrimaryPrelims[1]/Number[1]",
+      "sourceSubtreeSHA256": "0e64894b93896e23c7e661a42df2330cdcd184ef3947707a01cb1cac5a939cae",
+      "text": "2021 c. 13",
+      "presentedText": "2021 c. 13",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/13/introduction",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[3]/Number[1]",
+      "sourceSubtreeSHA256": "f034c2e408f21260e5810433bd80b33f3298f9118257fc0d0bec87c2fe9660e8",
+      "text": "SCHEDULE 3",
+      "presentedText": "SCHEDULE 3",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/3",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[3]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "3633e1a5b9e5b5f658e19a4a75f8d5917f1dc852f84d270f7044db85596ddf98",
+      "text": "Overhead line diversions",
+      "presentedText": "Overhead line diversions",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/3",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[3]/Reference[1]",
+      "sourceSubtreeSHA256": "f3a854a7f490ad8d859bad9defdb9332ed3a5ebcccfd69d75d7f66672c23b741",
+      "text": "\nSection 2(5)",
+      "presentedText": "\nSection 2(5)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/3",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/Number[1]",
+      "sourceSubtreeSHA256": "fe73089e21a2528e24765aca3bbde0f0bd8d13ae6ea0dbff397c0d6c12b494f0",
+      "text": "SCHEDULE 5",
+      "presentedText": "SCHEDULE 5",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/5",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "d56201de71bf4921b9bca5cc17d7ffc67203aaaa296ca797170fbbb0b9c1765c",
+      "text": "Highways: tables relevant to Part 2 of Schedule 4",
+      "presentedText": "Highways: tables relevant to Part 2 of Schedule 4",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/5",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/Reference[1]",
+      "sourceSubtreeSHA256": "3968c3ca85893273ad7bb424bd8099d229d32b4a6f62131b04355d741a88ca2c",
+      "text": "\nSection 3(3)",
+      "presentedText": "\nSection 3(3)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/5",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Number[1]",
+      "sourceSubtreeSHA256": "86fc4b893bab19b51273120ea80b4fecd987fad8ce95dbb05e005c95b91fc199",
+      "text": "SCHEDULE 8",
+      "presentedText": "SCHEDULE 8",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/8",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "29afb8d45bff002ad03f3a0230f745a110590538e76c554173879bc9c4c0f53b",
+      "text": "Land where powers of acquisition are limited to acquisition of rights or imposition of restrictive covenants",
+      "presentedText": "Land where powers of acquisition are limited to acquisition of rights or imposition of restrictive covenants",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/8",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Reference[1]",
+      "sourceSubtreeSHA256": "2f9c0200453c76ae83415fc406c90bc0fe9d2774fd054bffefff6a7e51d0d6fb",
+      "text": "\nSection 5(2)",
+      "presentedText": "\nSection 5(2)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/8",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[12]/Number[1]",
+      "sourceSubtreeSHA256": "549a2434abf8000394b3c44a797996f7054321b4338e08f1f72b05c57bec4c9e",
+      "text": "SCHEDULE 12",
+      "presentedText": "SCHEDULE 12",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/12",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[12]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "63ce6557b38af41d76b39f4a1b39897e8a7831553c0e0bde9572f3b2f072860b",
+      "text": "Highways: restrictions on powers to use subsoil and acquire land",
+      "presentedText": "Highways: restrictions on powers to use subsoil and acquire land",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/12",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[12]/Reference[1]",
+      "sourceSubtreeSHA256": "2d9ca04ffb83198cd7022faab3d6debdda467adf1072889123f956b8485c4cdb",
+      "text": "\nSection 8",
+      "presentedText": "\nSection 8",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/12",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[16]/Number[1]",
+      "sourceSubtreeSHA256": "a0f2eb615064e2888859cc4680d8bc01c1f61c40f860f25f1dd7f3cb09afd666",
+      "text": "SCHEDULE 16",
+      "presentedText": "SCHEDULE 16",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/16",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[16]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "858716b7e4173f11c02426159928bba2b8cb5c4458565db042ce65c3293fd9ee",
+      "text": "Temporary possession and use of land: table of land",
+      "presentedText": "Temporary possession and use of land: table of land",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/16",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 2,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[16]/Reference[1]",
+      "sourceSubtreeSHA256": "6c2ceb6411bc06f1d096d638bd1e48973c1b0a0a67eabcc19bc9d600ec2a9b92",
+      "text": "\nSection 13",
+      "presentedText": "\nSection 13",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/16",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Number[1]",
+      "sourceSubtreeSHA256": "c0d6fa514e9cbc6cfb7a94dba22b1e80996de2f64e1aa5ad5d8caa1ffc943aac",
+      "text": "SCHEDULE4A",
+      "presentedText": "SCHEDULE 4A",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "093f89694ffc9353f2e26d8a207a3f45404c11d8fda3caac9d3a726e0ac4a9ff",
+      "text": "UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS STRATEGY",
+      "presentedText": "UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS STRATEGY",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Reference[1]",
+      "sourceSubtreeSHA256": "25d95ecd039d9af441022cc549134b4dc129a460fbf343ff4946272779548ecd",
+      "text": "Section 65(3C)(a)(ii) and (b)",
+      "presentedText": "Section 65(3C)(a)(ii) and (b)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[1]/Number[1]",
+      "sourceSubtreeSHA256": "9d448353c0ab5484b2301498e01cb1ac59a7cda6bc72bd6ef461331eb3ff2fad",
+      "text": "PART1",
+      "presentedText": "PART 1",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[1]/Title[1]",
+      "sourceSubtreeSHA256": "9f875a7e98581ad71ba40dc074266c8462f3c37a888eba20bd0d0924c5ba99af",
+      "text": "Information which must be taken into account",
+      "presentedText": "Information which must be taken into account",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[2]/Number[1]",
+      "sourceSubtreeSHA256": "a348ea685a19ffadac4d389d8fd91fd665e80a31c14ab740cc3c071e2786066d",
+      "text": "PART2",
+      "presentedText": "PART 2",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[2]/Title[1]",
+      "sourceSubtreeSHA256": "410d095ee8965fe170d2bb4952b63a9543474d01f9387cbb496d12ed5b0e4340",
+      "text": "Matters which must be taken into account",
+      "presentedText": "Matters which must be taken into account",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[3]/Number[1]",
+      "sourceSubtreeSHA256": "7a8a317b630962e0ceb979ee8b0e85aadd7b30b17cd569a0855190c19e87faa0",
+      "text": "PART3",
+      "presentedText": "PART 3",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[3]/Title[1]",
+      "sourceSubtreeSHA256": "0cc161b46aa38cd2054f4ae4eb3dbe3fadbf466c4a27327b51fc13823240225b",
+      "text": "Information which may be taken into account",
+      "presentedText": "Information which may be taken into account",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/Number[1]",
+      "sourceSubtreeSHA256": "dc41c2fcfff3f95c2629befadc45f459d07083200e6766bb590a8e863834cff5",
+      "text": "SCHEDULE4B",
+      "presentedText": "SCHEDULE 4B",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "6b5cc11ca2bf4b8d68ecee7c57051cf4cafb854ae26464600b7a78d10137b2eb",
+      "text": "UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS PLAN - INFORMATION AND REQUIREMENTS",
+      "presentedText": "UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS PLAN - INFORMATION AND REQUIREMENTS",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/Reference[1]",
+      "sourceSubtreeSHA256": "48e11f89c7eeffa8e1a586a3ab26076d0d6995744a804567d8a437e49b1c7b8f",
+      "text": "Section 65A(2)",
+      "presentedText": "Section 65A(2)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Number[1]",
+      "sourceSubtreeSHA256": "9a316bfbaff7d6bfdf4011c1e6537f582ec7af9d89fadc32c9e3763f238c8c54",
+      "text": "PART1",
+      "presentedText": "PART 1",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Title[1]",
+      "sourceSubtreeSHA256": "b08aeaa6e7f9798e7d101eee147685717b59141efac06bf0dd169a054dba88a8",
+      "text": "Information which must be included in a business plan",
+      "presentedText": "Information which must be included in a business plan",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Pblock[1]/Title[1]",
+      "sourceSubtreeSHA256": "50b7696df2a64662a80507881a8f4416ae0b4fed1b518b05de3fb1595f7db800",
+      "text": "General",
+      "presentedText": "General",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Pblock[2]/Title[1]",
+      "sourceSubtreeSHA256": "ae639740a73ff8664415af919fcac1980eedb2a59a3e14caf4a7e07d79d5b0c6",
+      "text": "Information about the scheme",
+      "presentedText": "Information about the scheme",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Pblock[3]/Title[1]",
+      "sourceSubtreeSHA256": "e28c9fe161003604daa7f0bc32e3af73aaa70acc73856d261cd078f5deb686e1",
+      "text": "Information about the scheme proprietor",
+      "presentedText": "Information about the scheme proprietor",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Pblock[4]/Title[1]",
+      "sourceSubtreeSHA256": "2bc0ce8e3f27b510ea2cc9875904ccba01eb30ee09eb20b13f6496c7598a3df5",
+      "text": "Information following a triggering event",
+      "presentedText": "Information following a triggering event",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[2]/Number[1]",
+      "sourceSubtreeSHA256": "4c83add0321cbfd70eb339b0dfae97469ac8139fbcd3f20b9fca568940df796f",
+      "text": "PART2",
+      "presentedText": "PART 2",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[2]/Title[1]",
+      "sourceSubtreeSHA256": "8e6c3e1ad3ac51033831bb79a0ffcc18d89b98fbed7333d65c903754008bbbd2",
+      "text": "Requirements relating to a business plan",
+      "presentedText": "Requirements relating to a business plan",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/Number[1]",
+      "sourceSubtreeSHA256": "9c5b2523f8284f1f06876812618399cb26506e6ed460ba2608f9fbb9bce7818f",
+      "text": "SCHEDULE4C",
+      "presentedText": "SCHEDULE 4C",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/TitleBlock[1]/Title[1]",
+      "sourceSubtreeSHA256": "09db612e17bf0e7c75a97858bd2357e1f37d2da195520ad642bc14d9b269f362",
+      "text": "UNCONNECTED MULTIPLE EMPLOYER SCHEMES: PROMOTION OR MARKETING REQUIREMENT",
+      "presentedText": "UNCONNECTED MULTIPLE EMPLOYER SCHEMES: PROMOTION OR MARKETING REQUIREMENT",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/Reference[1]",
+      "sourceSubtreeSHA256": "6a991f820a79dc24c8f5c57d11b97905b3ba241b8673132a1d8fe995f70626d7",
+      "text": "Section 65D(1) and (2)",
+      "presentedText": "Section 65D(1) and (2)",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Number[1]",
+      "sourceSubtreeSHA256": "64fdd056db0bead0565a4b2db44a22f820ca157a40e56afd477138144ad4ce25",
+      "text": "PART1",
+      "presentedText": "PART 1",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Title[1]",
+      "sourceSubtreeSHA256": "7b250c53e9dc76bac40b1d639e41d73601e4d24701a92b147834980332f49486",
+      "text": "No promotion or marketing that is unclear or misleading without rectification",
+      "presentedText": "No promotion or marketing that is unclear or misleading without rectification",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Pblock[1]/Title[1]",
+      "sourceSubtreeSHA256": "664433a2916999c4f6d6c5ea612f1efd11426b4399060db32e83310d599adcf7",
+      "text": "Consistency",
+      "presentedText": "Consistency",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Pblock[2]/Title[1]",
+      "sourceSubtreeSHA256": "7516f60417745716f74e23ac2c101fa579dcc689b686703f864f3c99d9310998",
+      "text": "Transparency",
+      "presentedText": "Transparency",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Number[1]",
+      "sourceSubtreeSHA256": "2dbef10719137f716cc46d3ce3e7e406520881849a7c920051b9bde55d49df6d",
+      "text": "PART2",
+      "presentedText": "PART 2",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Title[1]",
+      "sourceSubtreeSHA256": "c7914a4cd0f97525c5820421728c142597fcd027fdbb58052e3b4aace78f17b4",
+      "text": "Promotion or marketing: systems and processes",
+      "presentedText": "Promotion or marketing: systems and processes",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[1]/Title[1]",
+      "sourceSubtreeSHA256": "afddb9cd060ab61bf5a2beb4739bad17fac141ce617a56d67ff393a79b0a9103",
+      "text": "Quality assurance",
+      "presentedText": "Quality assurance",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[2]/Title[1]",
+      "sourceSubtreeSHA256": "fb4007a241059b32b674f1828b98b87de77c3b82b2f27b7060c265a5b718598b",
+      "text": "Resource planning",
+      "presentedText": "Resource planning",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[3]/Title[1]",
+      "sourceSubtreeSHA256": "469d616c8e2bd991dcf94e59f1c23b56829f3247b4c45744b3587cfc23e1ce7a",
+      "text": "Feedback and complaints",
+      "presentedText": "Feedback and complaints",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[4]/Title[1]",
+      "sourceSubtreeSHA256": "f4c357ba0bb8d7561bfa5415e3185965cbb598c76bdde144d3cf507af95ce1fc",
+      "text": "Functionality of IT systems",
+      "presentedText": "Functionality of IT systems",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[5]/Title[1]",
+      "sourceSubtreeSHA256": "91f615674e27dc232cec083fbf9c309cbf4d2a1ec12ef92782e138a0e6d52fd7",
+      "text": "Risk management",
+      "presentedText": "Risk management",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[6]/Title[1]",
+      "sourceSubtreeSHA256": "f67464473af0879895e3ccf73043ae79cbeab272396f68276f47cf0e23d3b187",
+      "text": "Governance",
+      "presentedText": "Governance",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    },
+    {
+      "actNumber": 1,
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Pblock[7]/Title[1]",
+      "sourceSubtreeSHA256": "1136b89eb525719cd695e6e326f86b274d85f2244152e4c82d8c5cff841e1fa4",
+      "text": "Interpretation of Part 2",
+      "presentedText": "Interpretation of Part 2",
+      "owningHeldSourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "structuralHeadingNotSeparateNormativeBody": true
+    }
+  ],
+  "heldLabelsAlsoCorrected": [
+    {
+      "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+      "before": "SCHEDULE4A UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS STRATEGY",
+      "after": "SCHEDULE 4A UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS STRATEGY"
+    },
+    {
+      "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+      "before": "SCHEDULE4B UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS PLAN - INFORMATION AND REQUIREMENTS",
+      "after": "SCHEDULE 4B UNCONNECTED MULTIPLE EMPLOYER SCHEMES: BUSINESS PLAN - INFORMATION AND REQUIREMENTS"
+    },
+    {
+      "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C",
+      "before": "SCHEDULE4C UNCONNECTED MULTIPLE EMPLOYER SCHEMES: PROMOTION OR MARKETING REQUIREMENT",
+      "after": "SCHEDULE 4C UNCONNECTED MULTIPLE EMPLOYER SCHEMES: PROMOTION OR MARKETING REQUIREMENT"
+    }
+  ],
+  "actualWrongSpaceMutationsRejected": [
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[1]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[2]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[3]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[8]/ScheduleBody[1]/Part[3]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[1]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[9]/ScheduleBody[1]/Part[2]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[1]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    },
+    {
+      "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Number[1]/Character[1]",
+      "headingXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[10]/ScheduleBody[1]/Part[2]/Number[1]",
+      "actualDerivedNBSPChangedToSpaceRejected": true
+    }
+  ],
+  "sourceHeadingHelperSHA256": "bef278f47fbca69b00ca66e43e0f7f0b673a69eda6e43e411ffbc95527b01638",
+  "changedNewOverviewHTML": [
+    "acts/2021/1/index.html",
+    "acts/2021/13/index.html",
+    "acts/2021/2/index.html",
+    "acts/2021/27/index.html",
+    "acts/2021/28/index.html"
+  ],
+  "oldPublishedFilesChanged": 0,
+  "routeInputBeforeSHA256": "f95a91c4a515479a41c36f0def35914ede6855491e69026f7d91ff22bf297630",
+  "routeInputAfterSHA256": "6a01c01d03d66e52cfcb8af8d90d640137ccd3d99df14b293d82093eb49af321"
+}

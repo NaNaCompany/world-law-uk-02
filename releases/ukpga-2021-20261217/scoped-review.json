@@ -1,0 +1,269 @@
+{
+  "reviewedAt": "2026-12-16T23:32:13.537008+00:00",
+  "individualScopedRightsEditionAndRepeatedWordingReviewPassed": true,
+  "sourceActs": 35,
+  "sourceActsWithSubstantivePages": 33,
+  "licence": "Open Government Licence v3.0",
+  "licenceURL": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+  "positiveOfficialGrantEvidence": {
+    "refreshedPolicySHA256": "09fa491a94b93777a3a3c4c1234fd7da8f2bcdb5a62dc67d68f5a7947af66bb8",
+    "actualUnchangedOfficialPolicyEntities": 7,
+    "priorScopedOfficialPolicy": ".tools\\world-law-uk-20261217-reuse-recon\\reuse-and-access-review.json"
+  },
+  "publicDomainClaimed": false,
+  "absenceOfDCRightsUsedAsLicenceProof": false,
+  "requiredAttribution": "Contains public sector information licensed under the Open Government Licence v3.0. Source: legislation.gov.uk; Statute Law Database. © Crown copyright and database right. Preserve exact edition URLs, formatting and positional omission notices and no official endorsement.",
+  "all31ReferenceContextsRead": true,
+  "contextCounts": {
+    "rights-and-reproduction": 28,
+    "international-material-reference": 1,
+    "external-standards-and-reports": 2
+  },
+  "contextDispositions": {
+    "Act31": "Network-provider, data-holder and Secretary of State statutory permission conditions; no private records or private works imported. These permissions are not republication licences.",
+    "Act30": "Court judicial-review, CMA appeal and development-permission statutory conditions; no independent court records or private works imported.",
+    "Act26": "HMRC removal/disposal conditions and tax-law definitions of intellectual property creation/exploitation. Trafficking Convention identity/date reference and OECD 5 October 2015 Final Report on Neutralising the Effects of Hybrid Mismatch Arrangements compliance definition are statutory references only. No OECD report, treaty publication or underlying IP work imported.",
+    "Act12": "Court and CMA appeal permissions are statutory conditions, not source reuse licences."
+  },
+  "editionScope": "All35 captures are date-specific revised editions at their exact official DocumentURI. Latest consolidation, full commencement, current legal force, national completeness and indexing are not certified. Existing and historical editions remain unchanged.",
+  "officialRepresentations": {
+    "literalScopedWordStreamPairsEqual": 32,
+    "heldSourceRepresentationScopes": 3,
+    "all35LiteralStreamsEqualClaimed": false,
+    "statusOnlyCollapsedActs": [
+      13,
+      28
+    ],
+    "Act35Schedule5": {
+      "passed": true,
+      "reviewedAt": "2026-12-16T23:17:01.092823+00:00",
+      "actNumber": 35,
+      "sourceXMLSHA256": "adcb20d044197b0eab2ca2506957b266d3a8e97702e30e396dc60451085fd92b",
+      "sourceHTMLSHA256": "13a8594b3fd166de068567dccb1293d78aff6e46ebe0a350edbdfc225942600a",
+      "auditedScopedDifferenceCases": [
+        {
+          "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]/AppendText[1]",
+          "sourceAppendSHA256": "0697140bbe362a209f667a8551d2cecebb48d3effee6acd06ad2d80adca588ed",
+          "sourceAppendValue": ".",
+          "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]",
+          "sourceParentSHA256": "9df7d63b595b2b58c8c00d5a433f08282c1b6a2b7883e6548f4f73fc24e7a7d7",
+          "sourceBlockAmendmentAttributes": {
+            "TargetClass": "primary",
+            "TargetSubClass": "unknown",
+            "Context": "schedule",
+            "Format": "double"
+          },
+          "HTMLFrameXPath": "/div[1]/div[1]/p[943]/span[2]",
+          "HTMLFrameSHA256": "cc408ece0383994f73fff80673623d4596c5facd5f8ea41e1093737423dcd55b",
+          "exactHTMLScopedEndOffset": 80944,
+          "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+          "sourceXMLOffset": 80944,
+          "sourcePunctuationMustRemainInBody": true,
+          "varianceKind": "publisher-run-on-punctuation-omission",
+          "HTMLTableXPath": null,
+          "HTMLTableSHA256": null
+        },
+        {
+          "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+          "sourceAppendSHA256": "b61e5d8dad11799050755cde0eeb44b75d188143ff17b7df28960c2d3fc4273c",
+          "sourceAppendValue": ";",
+          "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]",
+          "sourceParentSHA256": "6e75c692cda05e87735c27fb7e4ab70852e50f2ab48d1fbe30f02e5a3f221fcc",
+          "sourceBlockAmendmentAttributes": {
+            "TargetClass": "primary",
+            "TargetSubClass": "unknown",
+            "Context": "schedule",
+            "Format": "double"
+          },
+          "HTMLFrameXPath": "/div[1]/div[1]/p[1009]/span[2]",
+          "HTMLFrameSHA256": "a75b54c95611d8a4fa05d9e4d287544b13ab7131a30b0719b1c4ba32eafd318c",
+          "exactHTMLScopedEndOffset": 86740,
+          "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+          "sourceXMLOffset": 86741,
+          "sourcePunctuationMustRemainInBody": true,
+          "varianceKind": "publisher-run-on-punctuation-omission",
+          "HTMLTableXPath": null,
+          "HTMLTableSHA256": null
+        },
+        {
+          "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+          "sourceAppendSHA256": "0697140bbe362a209f667a8551d2cecebb48d3effee6acd06ad2d80adca588ed",
+          "sourceAppendValue": ".",
+          "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]",
+          "sourceParentSHA256": "5f23b091ddb80d6f6dec6afd911b5e0c20c00f05fece58d5004bd9888bfaf71f",
+          "sourceBlockAmendmentAttributes": {
+            "TargetClass": "primary",
+            "TargetSubClass": "unknown",
+            "Context": "schedule",
+            "Format": "default"
+          },
+          "HTMLFrameXPath": "/div[1]/div[1]/p[1015]/span[2]",
+          "HTMLFrameSHA256": "495d78c4ad4b25f48cc6cbeb323570dfa7088b8bc31d56f86a1b9ace3d007d02",
+          "exactHTMLScopedEndOffset": 87455,
+          "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+          "sourceXMLOffset": 87457,
+          "sourcePunctuationMustRemainInBody": true,
+          "varianceKind": "comparison-only-table-suffix-already-present",
+          "HTMLTableXPath": "/div[1]/div[1]/div[142]",
+          "HTMLTableSHA256": "5f005c344fd4f3ff540105afb778855ca313f5962b425c685671c9573fc4eb42"
+        },
+        {
+          "sourceAppendXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+          "sourceAppendSHA256": "b61e5d8dad11799050755cde0eeb44b75d188143ff17b7df28960c2d3fc4273c",
+          "sourceAppendValue": ";",
+          "sourceParentXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]",
+          "sourceParentSHA256": "6e75c692cda05e87735c27fb7e4ab70852e50f2ab48d1fbe30f02e5a3f221fcc",
+          "sourceBlockAmendmentAttributes": {
+            "TargetClass": "primary",
+            "TargetSubClass": "unknown",
+            "Context": "schedule",
+            "Format": "double"
+          },
+          "HTMLFrameXPath": "/div[1]/div[1]/p[1020]/span[2]",
+          "HTMLFrameSHA256": "a75b54c95611d8a4fa05d9e4d287544b13ab7131a30b0719b1c4ba32eafd318c",
+          "exactHTMLScopedEndOffset": 87929,
+          "allSurroundingScopedWordsAndDigitsExactlyMatch": true,
+          "sourceXMLOffset": 87932,
+          "sourcePunctuationMustRemainInBody": true,
+          "varianceKind": "publisher-run-on-punctuation-omission",
+          "HTMLTableXPath": null,
+          "HTMLTableSHA256": null
+        }
+      ],
+      "actualPublisherPunctuationVariances": 3,
+      "alreadyPresentXHTMLTableSuffixes": 1,
+      "actualMutationsRejected": [
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]/AppendText[1]",
+          "case": "source-delimiter-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[5]/P1[1]/P1para[1]/AppendText[1]",
+          "case": "actual-HTML-word-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+          "case": "source-delimiter-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[11]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+          "case": "actual-HTML-word-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+          "case": "source-delimiter-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+          "case": "actual-HTML-word-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[12]/P1[5]/P1para[1]/AppendText[1]",
+          "case": "actual-table-cell-word-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+          "case": "source-delimiter-changed",
+          "rejected": true
+        },
+        {
+          "sourceXPath": "/Legislation[1]/Primary[1]/Schedules[1]/Schedule[5]/ScheduleBody[1]/P1group[14]/P1[1]/P1para[1]/P3[1]/P3para[1]/AppendText[1]",
+          "case": "actual-HTML-word-changed",
+          "rejected": true
+        }
+      ],
+      "allOtherScopedCharactersEqual": true,
+      "officialRepresentationsNotFalselyReportedAsEqual": true,
+      "sourceWordsDigitsOrPunctuationNormalized": false,
+      "candidateSourceIdentifierRequiringNotice": "http://www.legislation.gov.uk/id/ukpga/2021/35/schedule/5",
+      "notice": "Three source AppendText punctuation marks in Schedule 5 are present in the captured XML but absent from the corresponding captured XHTML run-on passages. A separate table-ending punctuation mark is present in both representations and remains retained. This reproduction preserves the XML punctuation. Consult the official source for legal effect.",
+      "finalBodyAndRightsEditionDedupAdmissionStillRequired": true,
+      "newPublicPages": 0
+    },
+    "comparisonOnlyScopeGapNotPublisherOmission": 1
+  },
+  "retainedDisplayReview": {
+    "sourceBoundSemanticReviewSHA256": "5e93ccd2ddd85a708e3ddd643b440ddc3dbb9a5e2990696c5279e4df8f02ce84",
+    "newSourceQNames": [
+      "BlockText",
+      "PsubBlock",
+      "Strong"
+    ],
+    "strongSourceElements": 330,
+    "sourceNonBreakingSpaceElements": 10,
+    "literalNBSPPerCharacter": 1,
+    "orderedLabelsReviewed": 695,
+    "explicitSourceOverrides": 527,
+    "implicitSourceLabels": 168,
+    "tableOwnedBareP3NotBodyCSS": 24,
+    "retainedBareP3BodyCases": 0,
+    "repealNodes": 29,
+    "inventedStrikethroughAdded": false,
+    "sourceOpeningQuotesAndPuncAfterRetained": true
+  },
+  "repeatedWordingReview": {
+    "groups": 7,
+    "actual10NewContextTextsAndStructuralContextsRead": true,
+    "dispositions": [
+      "Telecommunications2021s27 and Medicines2021s49 territorial extent belong to distinct enactments.",
+      "Environment2021s145 finances its own Act, unlike prior Victims/OnlineSafety/BuildingSafety contexts.",
+      "Finance2021s62 Part2 Plastic Packaging Tax Schedule11 reviews/appeals differs from Finance2023No2 Alcohol Duty.",
+      "Finance2021s135 defines abbreviations for that enactment; its table is positionally omitted.",
+      "CounterTerrorism2021s47 applies its own amendments to Sentencing2020, unlike later enactments.",
+      "Pension2021s10/s61 refusal-authorisation Tribunal provisions belong to Part1 and Northern Ireland Part2 respectively.",
+      "Pension2021s26/s77 authorised scheme lists likewise have distinct Part1/Northern Ireland Part2 scope."
+    ],
+    "distinctWithinBatchWordings": 1201,
+    "newHashesRelativeToPublishedPriorYearsSameRenderer": 1196,
+    "globalUniquenessAcrossDifferentRenderersCertified": false
+  },
+  "newSubstantiveSourceContextsForCandidate": 1204,
+  "privateNativeUnits": 1229,
+  "heldNonSubstantiveUnits": 25,
+  "heldSourceIdentifiers": [
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/introduction",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/1",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/2",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/3",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/4",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/5",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/6",
+    "http://www.legislation.gov.uk/id/ukpga/2021/28/section/7",
+    "http://www.legislation.gov.uk/id/ukpga/2021/27/schedule",
+    "http://www.legislation.gov.uk/id/ukpga/2021/26/section/106",
+    "http://www.legislation.gov.uk/id/ukpga/2021/26/section/129",
+    "http://www.legislation.gov.uk/id/ukpga/2021/17/section/69",
+    "http://www.legislation.gov.uk/id/ukpga/2021/13/introduction",
+    "http://www.legislation.gov.uk/id/ukpga/2021/13/section/1",
+    "http://www.legislation.gov.uk/id/ukpga/2021/13/section/2",
+    "http://www.legislation.gov.uk/id/ukpga/2021/13/section/3",
+    "http://www.legislation.gov.uk/id/ukpga/2021/13/section/4",
+    "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/3",
+    "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/5",
+    "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/8",
+    "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/12",
+    "http://www.legislation.gov.uk/id/ukpga/2021/2/schedule/16",
+    "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4A",
+    "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4B",
+    "http://www.legislation.gov.uk/id/ukpga/2021/1/schedule/4C"
+  ],
+  "allPrivateModelBodySourceCorruptionCasesRejected": 6554,
+  "sourceRawRendererUnchanged": true,
+  "sourceCharacterPresentationVersion": "clml-2021-source-character-presentation-v1",
+  "sourceCharacterPresentationSHA256": "42d92169cefd99268d9cd11bdcb0b33e9f24c83389fc80d4423f252d9c464981",
+  "sourceSpecificReviewPins": {
+    "new-source-presentation-semantic-review.json": "5e93ccd2ddd85a708e3ddd643b440ddc3dbb9a5e2990696c5279e4df8f02ce84",
+    "source-list-display-review.json": "e336eefdd473b39e64d7ba807b3b7d52dc5871d857817f3de638605572007eef",
+    "source-bound-comparison-v7-negative-tests.json": "b1316998138da55d4c9769f9c56c2ec286406ad98d992e9204ae0290724c234b",
+    "preprojection-scope-exceptions-review-v2.json": "f5e55355120c95749d82c0f0b04c2c2aca4d8ed018dbf56d648028da8709a0e7"
+  },
+  "fullCandidateHTMLDisplayNumericCanonicalPublisherCapacityAndLiveValidationPending": true,
+  "newPublicPages": 0
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "actNumber": 26,
+    "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[5]/P1group[1]/Title[1]/Repeal[1]",
+    "attributes": {
+      "ChangeId": "key-bc02bbad5d1aaba82d4343255b1293ba-1697720075264",
+      "CommentaryRef": "key-bc02bbad5d1aaba82d4343255b1293ba",
+      "RetainText": "true"
+    },
+    "sourceMarkerSHA256": "9bd582207c5837dfdb54bb2a1b5011feee6ce29a540687955f6276875fbbfe07",
+    "completeHeading": "Extension of temporary increase in annual investment allowance",
+    "headingXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[1]/Pblock[5]/P1group[1]/Title[1]",
+    "owningPage": "acts/2021/26/index.html"
+  },
+  {
+    "actNumber": 26,
+    "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[2]/Pblock[3]/P1group[3]/Title[1]/Repeal[1]",
+    "attributes": {
+      "ChangeId": "key-2c4cad8bc806294229106707b73c0831-1776693036900",
+      "CommentaryRef": "key-2c4cad8bc806294229106707b73c0831",
+      "RetainText": "true",
+      "SubstitutionRef": "key-2c4cad8bc806294229106707b73c0831-1776693036901"
+    },
+    "sourceMarkerSHA256": "b9f5b5c4666089de77d527a8329c4c360abdaa80e2ebcfd4bc00b831a4fcb603",
+    "completeHeading": "Meaning of  “plastic” and  “recycled plastic” , “recycled plastic” and “attributed recycled plastic” ",
+    "headingXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[2]/Pblock[3]/P1group[3]/Title[1]",
+    "owningPage": "acts/2021/26/index.html"
+  }
+]

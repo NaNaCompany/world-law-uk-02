@@ -1,0 +1,219 @@
+{
+  "reviewedAt": "2026-12-16T23:04:13.578040+00:00",
+  "preprojectionScopeReviewPassed": true,
+  "originalInventoryHoldsPreserved": 12,
+  "originalResolvedCases": [
+    {
+      "hold": {
+        "number": 17,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/Part[3]/Pblock[2]/P1group[5]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 4
+      },
+      "sourceIdentifier": "http://www.legislation.gov.uk/id/ukpga/2021/17/section/31",
+      "sourceNativeP1Count": 1,
+      "matchingMainBoundary": {
+        "anchorXPath": "/div[1]/div[1]/a[34]",
+        "headingXPath": "/div[1]/div[1]/h4[28]",
+        "headingSHA256": "3bbb50334fc35d40803017675b06c7554dc7c510f6217e7cf0fe1b4f9f35f3a2",
+        "sourceNumberAndTitleExactlyMatched": true
+      },
+      "allOtherAnchorsRemainNonStandalone": true,
+      "rawSourceOrHTMLChanged": false
+    }
+  ],
+  "newStatusOnlySourceCases": [
+    {
+      "hold": {
+        "number": 13,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[1]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "6bd839b27dcff22854db218f126435f3144911578df47b047f5b6483fb0548b5",
+      "officialSourceHTMLSHA256": "f375a8de96171ed0c3c40e970c93a7590aa653fe574469059445a7635ab0c0a7",
+      "nativeUnitSHA256": "b49fe5f968ce88f209ca543bfd978bae8c27eb67805d8f9665d3444040a2b186",
+      "capturedTitleStatesRepealed": "Non-Domestic Rating (Public Lavatories) Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 13,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[2]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "6bd839b27dcff22854db218f126435f3144911578df47b047f5b6483fb0548b5",
+      "officialSourceHTMLSHA256": "f375a8de96171ed0c3c40e970c93a7590aa653fe574469059445a7635ab0c0a7",
+      "nativeUnitSHA256": "d63de70e2f92bc69f50e568f4fed84dce5d39802b00ee505e2043bd0751cdc83",
+      "capturedTitleStatesRepealed": "Non-Domestic Rating (Public Lavatories) Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 13,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[3]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "6bd839b27dcff22854db218f126435f3144911578df47b047f5b6483fb0548b5",
+      "officialSourceHTMLSHA256": "f375a8de96171ed0c3c40e970c93a7590aa653fe574469059445a7635ab0c0a7",
+      "nativeUnitSHA256": "fffb0577d2616327fb45dea9109f4295632761419e627f0ec467fe799da5e7e5",
+      "capturedTitleStatesRepealed": "Non-Domestic Rating (Public Lavatories) Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 13,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[4]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "6bd839b27dcff22854db218f126435f3144911578df47b047f5b6483fb0548b5",
+      "officialSourceHTMLSHA256": "f375a8de96171ed0c3c40e970c93a7590aa653fe574469059445a7635ab0c0a7",
+      "nativeUnitSHA256": "43b91868e5b083d8e14ccbea844ab489e5230c5bf6ec7936f401a6c8a451e54a",
+      "capturedTitleStatesRepealed": "Non-Domestic Rating (Public Lavatories) Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[1]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "96133d1b25d07b6d5af51a9e72714e4d72709350864a82aba33b52c3d859f453",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[2]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "662b75e9eb7a05c11a352747eddc30b9a360b557ce514265eb19aaca2e94de18",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[3]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "385de30f53bab0124fedeeb9a3ef2c313ecd92e7644997eae32b70b12d97b1ae",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[4]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "186355b28a915a2ed4bc65ca2e1ca673e9e2db887c968361af80afaaff259e9b",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[5]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "f61a936a862d12f96422af79c08f55159a16be40bda775625a46c0ca8b58e7f7",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[6]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "6a49dec580e56569ccecf82ffd9d82ae052cf86e010c91117ca7b62ed494ff15",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    },
+    {
+      "hold": {
+        "number": 28,
+        "sourceXPath": "/Legislation[1]/Primary[1]/Body[1]/P1group[7]/P1[1]",
+        "reason": "Official HTML source ID is not uniquely observed",
+        "matches": 0
+      },
+      "officialSourceXMLSHA256": "d974a95111999019868cf67a625365352f34c830fae63a9209bd2e6247b1fc64",
+      "officialSourceHTMLSHA256": "0fd8cc6d3486bf3685b738d7a0c4f0bf70438550c8ac0036b9e74ce490777396",
+      "nativeUnitSHA256": "e913a08c75291f7f361380629957e303373af3f7e5584bca5530ea67b613dd25",
+      "capturedTitleStatesRepealed": "Health and Social Care Levy Act 2021 (repealed)",
+      "allPrimaryTextAndLongTitleSlotsEmptyOrDotOnly": true,
+      "notASubstantiveBodyBoundaryAdmission": true,
+      "keepOwnHeadingsNumberingAndExactOfficialURIOnOverview": true
+    }
+  ],
+  "remainingPreprojectionScopeHolds": 0,
+  "actualIndependentMutationsRejected": [
+    {
+      "actNumber": 13,
+      "case": "actual-source-normative-word-added",
+      "rejected": true
+    },
+    {
+      "actNumber": 13,
+      "case": "actual-HTML-title-changed",
+      "rejected": true
+    },
+    {
+      "actNumber": 28,
+      "case": "actual-source-normative-word-added",
+      "rejected": true
+    },
+    {
+      "actNumber": 28,
+      "case": "actual-HTML-title-changed",
+      "rejected": true
+    }
+  ],
+  "originalScopeReportAndSourcesUnchanged": true,
+  "privateEligibilityMustStillRejectAllNonSubstantiveUnits": true,
+  "bodyRightsEditionAndOwnHTMLAdmissionApproved": false,
+  "newPublicPages": 0
+}

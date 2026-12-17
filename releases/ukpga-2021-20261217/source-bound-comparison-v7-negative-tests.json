@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "actualSourceAndXHTMLMutationsRejected": 9,
+  "cases": [
+    {
+      "case": "unnumbered-source-cell-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': True, 'sourceAppendTextSplices': 4, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': None}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "unnumbered-XHTML-cell-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': True, 'sourceAppendTextSplices': 4, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': None}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "unnumbered-XHTML-close-quote-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': True, 'sourceAppendTextSplices': 4, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': None}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "unnumbered-source-append-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': False, 'sourceAppendTextSplices': 1, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': 169463}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "unnumbered-source-format-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': True, 'sourceAppendTextSplices': 4, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': None}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "numbered-default-source-table-number-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': False, 'sourceAppendTextSplices': 0, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': 92765}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "numbered-default-XHTML-append-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': False, 'sourceAppendTextSplices': 0, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': 92765}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "numbered-default-source-format-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': False, 'sourceAppendTextSplices': 0, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': 92765}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": false,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": true,
+      "sourceOriginalsChanged": false
+    },
+    {
+      "case": "retained-source-word-changed",
+      "actualNativeExit": 0,
+      "stdout": "{'actNumber': 26, 'sameWithinDiagnosticScope': False, 'sourceAppendTextSplices': 3, 'unwrappedNumberMappings': 0, 'firstDifferenceOffset': 169}\n",
+      "stderr": "",
+      "actualOriginalBoundCaseRejected": true,
+      "retainedTextMutationStillDetected": true,
+      "excludedCellMutationNotFalselyCalledRetainedTextMutation": false,
+      "sourceOriginalsChanged": false
+    }
+  ],
+  "originalComparatorSHA256": "2b4838d8e4589d19b1b8a7dc6f469d0499245054f00423d6a91d09b186eacd61",
+  "originalSourceCaptureHashesUnchanged": true,
+  "all32EqualPositiveSourcesAndThreeHeldScopesPreserved": true,
+  "newBindingsAreSpecificSourceSuffixProofsNotBlanketMediaOrTextApproval": true
+}
